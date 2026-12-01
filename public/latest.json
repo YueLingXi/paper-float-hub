@@ -1,13 +1,281 @@
 {
-  "generated_at": "2026-11-30T02:16:15.231451Z",
-  "date": "2026-11-30",
-  "total": 0,
+  "generated_at": "2026-12-01T09:36:05.866524Z",
+  "date": "2026-12-01",
+  "total": 9,
   "groups": {
-    "CCF-A": [],
+    "CCF-A": [
+      "arxiv:2611.40413",
+      "arxiv:2611.40090",
+      "arxiv:2611.39517"
+    ],
     "CCF-B": [],
     "CCF-C": [],
-    "arXiv": [],
+    "arXiv": [
+      "arxiv:2611.41223",
+      "arxiv:2611.41580",
+      "arxiv:2611.40323",
+      "arxiv:2611.39866",
+      "arxiv:2611.41382",
+      "arxiv:2611.41123"
+    ],
     "unmatched": []
   },
-  "papers": []
+  "papers": [
+    {
+      "id": "arxiv:2611.41223",
+      "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
+      "abstract": "AI agents are evolving from conversational assistants into autonomous systems that reason, plan and act on behalf of people and organisations. Their weak points are increasingly found not in the language model itself but around it: in what the agent remembers, in how its knowledge is grounded, in how it shares knowledge with other agents, and in how much we can trust its actions. This white paper is the joint statement of the speakers and panelists of the Olympia AI Data Infrastructure Summit 2026 (Heraklion, Crete, 4--5 November 2026), which brought together researchers in knowledge representation, AI agents and data management, and industrial research and development leaders. We state eleven shared principles, summarise the state of the art on enterprise ontologies, neuro-symbolic knowledge engineering, agent memory, trustworthy autonomy and data infrastructure, introduce a reference view and a minimal formal vocabulary that connects these topics, and formulate the open questions and shared intentions that we consider most important. Our central position is that agent memory is a decision problem over information, not merely a storage problem, and that ontologies and knowledge graphs are best seen as a reliability and structure layer inside hybrid memory architectures.",
+      "authors": [
+        "Yannis Tzitzikas",
+        "Nikos Ntarmos",
+        "Nick Bassiliades",
+        "Diego Calvanese",
+        "Georgios Chalkiadakis",
+        "Diego Collarana",
+        "Claudia d'Amato",
+        "Martin Doerr",
+        "Yannis Ioannidis",
+        "Shang-Ling Jui",
+        "Arijit Khan",
+        "Kostas Magoutis",
+        "Georgios Paliouras",
+        "Jeff Z. Pan",
+        "Ioannis Pitas",
+        "Dimitris Plexousakis",
+        "Joseph Sifakis",
+        "Grigoris Tsagkatakis",
+        "Grigoris Tsoumakas",
+        "Panos Vassiliadis",
+        "Bo Zhao"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-11-30",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 6,
+      "url": "https://arxiv.org/abs/2611.41223",
+      "pdf_url": "https://arxiv.org/pdf/2611.41223.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2611.41580",
+      "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+      "abstract": "Multimodal agents that interact with users over days or months must remember not only what was said, but also what was shown, heard, and played. Current memory benchmarks offer limited modality coverage and often rely on aggregate scores that conflate retrieval and answer-generation errors. We introduce OmniMemBench, a long-term memory benchmark of multi-session dialogues that interleave images, audio, and video, with 103 characters and 6,655 QAs across eight task types and four context tiers. An anti-leakage pipeline filters out questions that a text-only model can answer from the dialogue alone. Two LLM-judged retrieval metrics, Clue Coverage and Entry Relevance, score the retrieved content rather than entry IDs, so RAG and memory systems can be diagnosed on the same scale. Injecting unrelated distractor sessions scales the context from 128K to 1M tokens while keeping the evidence and answers fixed. We evaluate 13 pipeline configurations and seven full-context models with GLM-5.2 as the judge, and validate its answer and retrieval scores against independent human annotations. The strongest full-context models score highest overall, while simple retrieval remains better at single-hop fact lookup. Converting media to captions works better than indexing raw media in all four methods that support both, yet case studies show that captions can drop perceptual details, raw-media retrieval can miss the required entry, and the QA model can misread correctly retrieved media. Retrieving more entries improves QA, whereas a larger model for memory construction brings no consistent gain. OmniMemBench provides a common testbed for studying how multimodal agents retain, retrieve, and use past information. The evaluation code (https://github.com/jshmshijh/OmniMemBench) and benchmark dataset (https://huggingface.co/datasets/jshmsjh/OmniMemBench) are publicly available.",
+      "authors": [
+        "Junhan Shi",
+        "Qiyi Wang",
+        "Zhenning Shi",
+        "Xiongwei Wu",
+        "Ming Ma",
+        "Baoqi Pei",
+        "Yong Jiang",
+        "Qing Li",
+        "Weigao Sun",
+        "Yiran Zhong",
+        "Steven Hoi"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-11-30",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2611.41580",
+      "pdf_url": "https://arxiv.org/pdf/2611.41580.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2611.40413",
+      "title": "SieveVL: A Sub-Billion Dual-Granularity Evidence Reranker and Localizer for Multimodal Retrieval-Augmented Generation",
+      "abstract": "Multimodal retrieval-augmented generation (MRAG) degrades when coarse retrievers pass visually similar distractors, redundant pages, and unpruned forms to strong readers. Existing 2B-8B rerankers perform coarse ordering only without calibration, while visual citation frameworks restrict scope to documents or couple grounding to heavy autoregressive decoding. We propose SieveVL-0.8B, a unified 0.873B evidence sieve (23.68M trainable parameters across unfrozen visual.merger, language-model LoRA, a Yes-No-initialized support head, and a bilinear pointer head) that executes candidate reranking, intra-page region localization, and hierarchical six-strip pruning in decoupled, non-autoregressive forward passes before a frozen 27B reader. Trained under a six-stratum listwise-citation objective with stripped image titles, one frozen SieveVL-0.8B (Main) checkpoint reaches 58.98% 27B accuracy on MRAG-Bench (+1.85 pp over CLIP, 95% CI [+0.07, +3.67]; ahead of a 2.44 times larger ACL 2026 canonical selector and an 8B reranker in point accuracy at 1.51-3.13 times lower latency, reversing CLIP's no-gold distraction drop by +3.02 pp) and outperforms the 2B baseline on 5/6 metrics across all 374 Visual-RAG Section 5.1 pools (62.57% Hit@5; 19.09% Recall@10), cuts 50.9%-84.5% of reader visual tokens across XFUND, MP-DocVQA, and zero-shot English FUNSD given OCR/layout boxes (96.43% Band Hit@1; 0.0% wrong-field recovery), and attains 0.8755 ANLS and 81.83% isolated answer-page accuracy on the 5,019-question ICDAR RRC MP-DocVQA hidden test server (2026-11-26 snapshot, numerically placing #5). Furthermore, its null-anchored listwise calibration variant (Null-Cal) enables zero-tuning $τ=0$ abstention on MRAG-Bench (57.58% accuracy, -12.5% visual tokens) and reaches 0.8714 Top-2 ANLS on MP-DocVQA val.",
+      "authors": [
+        "Haoyue Peng",
+        "Yuan Liu",
+        "Fanliang Hu",
+        "Lei Huang",
+        "Wenli Cai"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-11-30",
+      "venue": null,
+      "ccf_level": "A",
+      "arxiv_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "matched_keywords": [],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2611.40413",
+      "pdf_url": "https://arxiv.org/pdf/2611.40413.pdf",
+      "ccf_match": "ACL"
+    },
+    {
+      "id": "arxiv:2611.40323",
+      "title": "When Does Query Expansion Help Agent Memory? A Multi-Seed Study of Selective Expansion and Gate Reliability",
+      "abstract": "Long-horizon software agents store execution traces and later retrieve them with natural-language questions, so the query and the memory are written in different \"languages\". LLM query expansion can bridge this gap, but it costs generation on every query. We study Selective Query-Side Expansion (SQE), which expands a query with hypothetical execution traces and paraphrases only when the top-1 dense retrieval score is low, then fuses all rankings with Reciprocal Rank Fusion. Across 8 resampled memory stores with rebuilt indices (4,000 queries over SWE-smith agent steps), SQE reaches 69.4% Recall@5 while expanding 48% of queries; in a token-measured rerun it uses 55% fewer LLM tokens than always-on expansion. The observed gain over dense retrieval is 0.9 Recall@5 points (95% CI [+0.1, +1.7], Holm-adjusted p=0.092). Recall@1 drops, and the fixed top-1 gate shows no reliable gain over random selection at a similar budget. In an oracle analysis, expansion helps only 5.3% of queries and hurts 4.2%, so a perfect gate for this policy gains at most 5.3 points. We release the memory stores, per-method summaries, and analysis scripts.",
+      "authors": [
+        "Salomon Diei"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-11-30",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.IR",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2611.40323",
+      "pdf_url": "https://arxiv.org/pdf/2611.40323.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2611.40090",
+      "title": "How Much Do Language Models Already Know About AI Systems on a Benchmark?",
+      "abstract": "We predict if an AI system will answer each question of a benchmark correctly, starting before we see any of its graded answers. Claude reads the name of the system, a few public facts and a few sample questions, and estimates its accuracy. On seven public benchmarks not used in development, each with at least 25 systems, the estimates explain 50 to 89% of the true differences in accuracy between systems. This share shows the builders of a benchmark how much of the differences between known systems a language model can already guess. The prompt has no results of these benchmarks, but the benchmarks and the systems all predate the training cutoff of Claude Opus 5.5. On eight benchmarks released after the cutoff, estimates without sample questions order systems little better than their release dates. Before the first graded answer, the estimate is about as accurate as four to eight graded answers. In simulation, it gives most of the gain of the language-model parts of our submitted predictor. In trial runs of the Predictive AI Evaluation Competition at NeurIPS 2026, it made the Brier score on hidden benchmarks before the first answer about a fifth lower than a 50% guess. We release a script that computes this share for other benchmarks with at least 25 measured systems.",
+      "authors": [
+        "Siwei Shan",
+        "Sunny Yang",
+        "Weiyan Zhao"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-11-29",
+      "venue": null,
+      "ccf_level": "A",
+      "arxiv_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "matched_keywords": [],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2611.40090",
+      "pdf_url": "https://arxiv.org/pdf/2611.40090.pdf",
+      "ccf_match": "NeurIPS"
+    },
+    {
+      "id": "arxiv:2611.39866",
+      "title": "FAIRP: Fidelity-Aware Image-Only Retrieval Poisoning in Multimodal RAG",
+      "abstract": "Existing knowledge base (KB) poisoning attacks on multimodal retrieval-augmented generation (RAG) typically rely on attacker-crafted misleading text or images designed around predefined outputs. We propose FAIRP (Fidelity-Aware Image-only Retrieval Poisoning), an image-only poisoning framework that manipulates retrieval without controlling paired text, specifying target answers, or using gradients from the downstream vision-language model (VLM). Starting from images unrelated to the query, the attacker optimizes pixel perturbations to improve their retrieval rankings; after submission, the KB automatically generates paired text through the normal ingestion process. The resulting image-text records compete with existing records for retrieval, alter evidence selection, and turn correct Clean-RAG answers into incorrect ones, while the original KB records and all model parameters remain unchanged. We evaluate our method on InfoSeek using three retrievers under three retrieval configurations and four VLMs, achieving average ASRs of 77.6% and 51.6% for fixed-query and category-shared attacks, respectively. Experiments with two models, each serving as both the retriever and captioner, demonstrate that our attack can manipulate retrieval while preserving caption fidelity, revealing differences in task-specific visual feature utilization. Further analyses examine attack effectiveness through question reformulation, transferability, and ablation studies.",
+      "authors": [
+        "Shuo Ju",
+        "Huashan Chen",
+        "Haotang Li",
+        "Kebin Peng",
+        "Feng Liu",
+        "Sen He",
+        "Han Xu"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-11-29",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "matched_keywords": [
+        "multimodal rag"
+      ],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2611.39866",
+      "pdf_url": "https://arxiv.org/pdf/2611.39866.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2611.39517",
+      "title": "Does an LLM Need the Citation Sentence? A Field-Ablation Study of Zero- and Few-Shot Citation Intent Classification",
+      "abstract": "Citation intent classification, labeling why a paper cites another, is usually solved by fine-tuning an encoder on the inline citation sentence. We ask what a zero- or few-shot large language model (LLM) actually needs to perform this task, and what prompting costs relative to supervised classification. Eight open-weight LLMs (8B--20B parameters) are evaluated on ACL-ARC (six classes) and SciCite (three classes) under a field-ablation design: four prompt-content variants (citation sentence only; sentence plus abstracts and author lists; abstracts only; author lists only), two prompt styles, and zero- to six-shot conditions, scored on a fixed comparable sample of 92 ACL-ARC and 1,466 SciCite test rows with paired bootstrap tests (10,000 resamples). Withholding the citation sentence is uniformly damaging: in all eight models on both datasets the better text-based variant beats the better metadata-only variant, and author lists alone reach only 0.09--0.35 macro-F1. Appending metadata to the sentence helps inconsistently and significantly hurts on SciCite at three-shot. A prompt with explicit label definitions significantly improves three-shot SciCite macro-F1 ($+0.095$ and $+0.028$ for the two models tested). Reasoning-mode models gain no accuracy and cost 22--653$\\times$ the per-request latency of direct-answer models. Fine-tuned SciBERT and SPECTER classifiers (0.70 and 0.85 macro-F1 versus 0.62 and 0.76 for the best prompt) beat every prompted configuration; frozen-encoder baselines do not reliably do so. Metadata-only accuracy does not track the cited paper's citation count (Spearman $|ρ|\\le0.04$), giving no evidence of an author-fame memorization shortcut. The results argue against metadata-only pipelines and reasoning-oriented models for this task, and cast prompting as a fallback when no labeled data exists.",
+      "authors": [
+        "Davi A. Bezerra",
+        "Diego R. Amancio"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-11-29",
+      "venue": null,
+      "ccf_level": "A",
+      "arxiv_category": "cs.DL",
+      "categories": [
+        "cs.DL",
+        "cs.CL"
+      ],
+      "matched_keywords": [],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2611.39517",
+      "pdf_url": "https://arxiv.org/pdf/2611.39517.pdf",
+      "ccf_match": "ACL"
+    },
+    {
+      "id": "arxiv:2611.41382",
+      "title": "Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems",
+      "abstract": "Multi-agent language model systems increasingly rely on shared, persistent memory to coordinate specialized agents, yet existing memory mechanisms provide limited support for resolving contradictory writes in a deterministic, auditable manner. Conventional approaches such as last-write-wins, summarization, and model-based judging may overwrite valid information, depend on non-deterministic decisions, or allow repeated unsupported claims to gain legitimacy. This paper presents the Conflict Resolution Tracer (CRT), a deterministic, zero-LLM middleware for conflict resolution and concurrency control in shared agent memory. CRT enforces a fixed write pipeline comprising provenance validation, oscillation detection, per-path locking, evidence-based arbitration, and immutable lineage tracking. Conflicting claims are scored deterministically from recency, middleware-verified evidence confidence, and domain-specific historical trust, with agent-reported confidence excluded from arbitration. When competing claims are insufficiently distinguishable, CRT abstains and preserves both alternatives rather than forcing an arbitrary decision. We evaluate CRT on three heterogeneous benchmarks spanning real-world rumor verification, multi-provider question answering, and synthetic multi-agent memory. Compared with last-write-wins, CRT improves selective accuracy on every track, significantly so only on the synthetic MSM benchmark, and lowers the incorrect-overwrite rate by 67.8% on QACC and 45.3% on MSM while deciding fewer cases. These gains come at the cost of lower coverage, an explicit precision-coverage trade-off introduced by abstention. The results show that deterministic middleware can deliver reproducible, auditable conflict resolution while preserving disputed information and reducing silent state corruption.",
+      "authors": [
+        "Maryem Jlassi",
+        "Hadi Hasan",
+        "Ali Chehab"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-11-30",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 3,
+      "url": "https://arxiv.org/abs/2611.41382",
+      "pdf_url": "https://arxiv.org/pdf/2611.41382.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2611.41123",
+      "title": "PRISM: A Personalized Dual-Memory Self-Evolving Framework",
+      "abstract": "Large language model (LLM)-based agents increasingly rely on external memory to support long-horizon, user-centric interactions. However, most existing memory frameworks treat memory as a static store-and-retrieve component, limiting their ability to capture evolving user needs and generate personalized responses. We propose PRISM, a personalized dual-memory self-evolving framework that jointly models user memory and agent memory. PRISM stores user-related information in a structured memory graph and learns task-oriented strategies from long-term interaction trajectories and feedback signals. It further introduces a self-evolution process that refines the interaction pool and optimizes retrieval and response strategies over time. Experiments on Mem-PAL and KnowMeBench show that PRISM consistently outperforms representative memory-augmented baselines, improving long-term memory recall, personalized reasoning, and user-aligned response generation.",
+      "authors": [
+        "Qijia Zhuang",
+        "Xueming Han",
+        "Jiaheng Liu",
+        "Yuyao Zhang",
+        "Fanyu Meng",
+        "Junlan Feng",
+        "Yuxiang Ren"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-11-30",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 3,
+      "url": "https://arxiv.org/abs/2611.41123",
+      "pdf_url": "https://arxiv.org/pdf/2611.41123.pdf",
+      "ccf_match": null
+    }
+  ]
 }
