@@ -1,20 +1,19 @@
 {
-  "generated_at": "2026-12-01T09:36:05.866524Z",
-  "date": "2026-12-01",
-  "total": 9,
+  "generated_at": "2026-12-02T16:26:29.302379Z",
+  "date": "2026-12-02",
+  "total": 8,
   "groups": {
     "CCF-A": [
-      "arxiv:2611.40413",
-      "arxiv:2611.40090",
-      "arxiv:2611.39517"
+      "arxiv:2612.00540",
+      "arxiv:2611.40413"
     ],
     "CCF-B": [],
     "CCF-C": [],
     "arXiv": [
       "arxiv:2611.41223",
+      "arxiv:2612.01503",
       "arxiv:2611.41580",
       "arxiv:2611.40323",
-      "arxiv:2611.39866",
       "arxiv:2611.41382",
       "arxiv:2611.41123"
     ],
@@ -63,6 +62,59 @@
       "url": "https://arxiv.org/abs/2611.41223",
       "pdf_url": "https://arxiv.org/pdf/2611.41223.pdf",
       "ccf_match": null
+    },
+    {
+      "id": "arxiv:2612.01503",
+      "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+      "abstract": "LLM agents performing multi-step tasks often need earlier observations or action outcomes that are no longer available in the current observation. We call this information decision-critical when changing its value changes the correct next action while the task and current observation remain fixed. Existing memory benchmarks evaluate information recovery or task execution, but do not systematically check whether changing the earlier information being tested changes the correct next action. We introduce the Decision-Critical Memory Benchmark (DC-Bench), containing 800 trajectory pairs across eight domains spanning web, desktop, mobile, and tool use. Each pair differs locally in earlier information but shares the same task and current observation, while requiring different next actions. We evaluate information recoverability (L1) through a fixed reader and decision use (L2) through a fixed policy, testing whether the same memory supports recovery of decision-critical information and correct action selection. Paired accuracy requires correct responses for both trajectories, so a default response that succeeds in only one receives no credit. We evaluate 12 existing methods covering rule-based history retention, in-context memory, and external memory. Their best paired accuracies are 57.5% at L1 and 27.9% at L2. We also introduce DC-Ledger, a training-free in-context memory method that selects ledger fields by reasoning about how different values would change the correct action. It achieves 64.6% at L1 and 37.5% at L2, outperforming the evaluated existing methods at both levels.",
+      "authors": [
+        "Leon Oks",
+        "Kelvin Li",
+        "Wei Lin",
+        "Dhruv Pendharkar",
+        "Leonid Karlinsky",
+        "Trevor Darrell",
+        "Roei Herzig"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-01",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.01503",
+      "pdf_url": "https://arxiv.org/pdf/2612.01503.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2612.00540",
+      "title": "Predicting LLM Benchmark Performance from Few Labels: LLM-Rated Item Difficulty and Hierarchical Shrinkage for Cold-Start Evaluation",
+      "abstract": "We describe an entry to the NeurIPS 2026 Predictive AI Evaluation Competition, which asks for the probability that an AI system answers a benchmark item correctly, given the system's and the item's attributes and up to 31 outcomes revealed at test time from a benchmark never seen in training. Our predictor adds three terms in logit space: a subject prior from a small network on the subject's name embedding, an item-difficulty rating obtained by asking a language model what share of frontier models would solve the item, and three one-parameter logistic corrections fit on the revealed outcomes at benchmark, subject, and item level. On a local protocol of 13 held-out benchmarks and 819 subject-benchmark pairs the method scores a Brier ALC of 0.194 against 0.229 for a hierarchical-mean baseline. The rating is the main term that acts before any outcome is revealed, moving the budget-0 Brier score from 0.245 to 0.221, and its value is strongly domain-dependent: it is highly predictive on knowledge benchmarks and weak on most others, including agentic and multimodal tasks. The item-level correction accounts for most of the gain at large budgets but needs several evaluated subjects per benchmark. Code, trained weights, and cached ratings are released.",
+      "authors": [
+        "Het Patel",
+        "Suki Wang",
+        "Dawon Ahn",
+        "Evangelos E. Papalexakis"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-11-30",
+      "venue": null,
+      "ccf_level": "A",
+      "arxiv_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "matched_keywords": [],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.00540",
+      "pdf_url": "https://arxiv.org/pdf/2612.00540.pdf",
+      "ccf_match": "NeurIPS"
     },
     {
       "id": "arxiv:2611.41580",
@@ -146,82 +198,6 @@
       "url": "https://arxiv.org/abs/2611.40323",
       "pdf_url": "https://arxiv.org/pdf/2611.40323.pdf",
       "ccf_match": null
-    },
-    {
-      "id": "arxiv:2611.40090",
-      "title": "How Much Do Language Models Already Know About AI Systems on a Benchmark?",
-      "abstract": "We predict if an AI system will answer each question of a benchmark correctly, starting before we see any of its graded answers. Claude reads the name of the system, a few public facts and a few sample questions, and estimates its accuracy. On seven public benchmarks not used in development, each with at least 25 systems, the estimates explain 50 to 89% of the true differences in accuracy between systems. This share shows the builders of a benchmark how much of the differences between known systems a language model can already guess. The prompt has no results of these benchmarks, but the benchmarks and the systems all predate the training cutoff of Claude Opus 5.5. On eight benchmarks released after the cutoff, estimates without sample questions order systems little better than their release dates. Before the first graded answer, the estimate is about as accurate as four to eight graded answers. In simulation, it gives most of the gain of the language-model parts of our submitted predictor. In trial runs of the Predictive AI Evaluation Competition at NeurIPS 2026, it made the Brier score on hidden benchmarks before the first answer about a fifth lower than a 50% guess. We release a script that computes this share for other benchmarks with at least 25 measured systems.",
-      "authors": [
-        "Siwei Shan",
-        "Sunny Yang",
-        "Weiyan Zhao"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-11-29",
-      "venue": null,
-      "ccf_level": "A",
-      "arxiv_category": "cs.LG",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "matched_keywords": [],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2611.40090",
-      "pdf_url": "https://arxiv.org/pdf/2611.40090.pdf",
-      "ccf_match": "NeurIPS"
-    },
-    {
-      "id": "arxiv:2611.39866",
-      "title": "FAIRP: Fidelity-Aware Image-Only Retrieval Poisoning in Multimodal RAG",
-      "abstract": "Existing knowledge base (KB) poisoning attacks on multimodal retrieval-augmented generation (RAG) typically rely on attacker-crafted misleading text or images designed around predefined outputs. We propose FAIRP (Fidelity-Aware Image-only Retrieval Poisoning), an image-only poisoning framework that manipulates retrieval without controlling paired text, specifying target answers, or using gradients from the downstream vision-language model (VLM). Starting from images unrelated to the query, the attacker optimizes pixel perturbations to improve their retrieval rankings; after submission, the KB automatically generates paired text through the normal ingestion process. The resulting image-text records compete with existing records for retrieval, alter evidence selection, and turn correct Clean-RAG answers into incorrect ones, while the original KB records and all model parameters remain unchanged. We evaluate our method on InfoSeek using three retrievers under three retrieval configurations and four VLMs, achieving average ASRs of 77.6% and 51.6% for fixed-query and category-shared attacks, respectively. Experiments with two models, each serving as both the retriever and captioner, demonstrate that our attack can manipulate retrieval while preserving caption fidelity, revealing differences in task-specific visual feature utilization. Further analyses examine attack effectiveness through question reformulation, transferability, and ablation studies.",
-      "authors": [
-        "Shuo Ju",
-        "Huashan Chen",
-        "Haotang Li",
-        "Kebin Peng",
-        "Feng Liu",
-        "Sen He",
-        "Han Xu"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-11-29",
-      "venue": null,
-      "ccf_level": null,
-      "arxiv_category": "cs.CV",
-      "categories": [
-        "cs.CV"
-      ],
-      "matched_keywords": [
-        "multimodal rag"
-      ],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2611.39866",
-      "pdf_url": "https://arxiv.org/pdf/2611.39866.pdf",
-      "ccf_match": null
-    },
-    {
-      "id": "arxiv:2611.39517",
-      "title": "Does an LLM Need the Citation Sentence? A Field-Ablation Study of Zero- and Few-Shot Citation Intent Classification",
-      "abstract": "Citation intent classification, labeling why a paper cites another, is usually solved by fine-tuning an encoder on the inline citation sentence. We ask what a zero- or few-shot large language model (LLM) actually needs to perform this task, and what prompting costs relative to supervised classification. Eight open-weight LLMs (8B--20B parameters) are evaluated on ACL-ARC (six classes) and SciCite (three classes) under a field-ablation design: four prompt-content variants (citation sentence only; sentence plus abstracts and author lists; abstracts only; author lists only), two prompt styles, and zero- to six-shot conditions, scored on a fixed comparable sample of 92 ACL-ARC and 1,466 SciCite test rows with paired bootstrap tests (10,000 resamples). Withholding the citation sentence is uniformly damaging: in all eight models on both datasets the better text-based variant beats the better metadata-only variant, and author lists alone reach only 0.09--0.35 macro-F1. Appending metadata to the sentence helps inconsistently and significantly hurts on SciCite at three-shot. A prompt with explicit label definitions significantly improves three-shot SciCite macro-F1 ($+0.095$ and $+0.028$ for the two models tested). Reasoning-mode models gain no accuracy and cost 22--653$\\times$ the per-request latency of direct-answer models. Fine-tuned SciBERT and SPECTER classifiers (0.70 and 0.85 macro-F1 versus 0.62 and 0.76 for the best prompt) beat every prompted configuration; frozen-encoder baselines do not reliably do so. Metadata-only accuracy does not track the cited paper's citation count (Spearman $|ρ|\\le0.04$), giving no evidence of an author-fame memorization shortcut. The results argue against metadata-only pipelines and reasoning-oriented models for this task, and cast prompting as a fallback when no labeled data exists.",
-      "authors": [
-        "Davi A. Bezerra",
-        "Diego R. Amancio"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-11-29",
-      "venue": null,
-      "ccf_level": "A",
-      "arxiv_category": "cs.DL",
-      "categories": [
-        "cs.DL",
-        "cs.CL"
-      ],
-      "matched_keywords": [],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2611.39517",
-      "pdf_url": "https://arxiv.org/pdf/2611.39517.pdf",
-      "ccf_match": "ACL"
     },
     {
       "id": "arxiv:2611.41382",
