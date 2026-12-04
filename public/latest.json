@@ -1,32 +1,117 @@
 {
-  "generated_at": "2026-12-03T20:45:13.030303Z",
-  "date": "2026-12-03",
-  "total": 1,
+  "generated_at": "2026-12-04T10:26:34.301572Z",
+  "date": "2026-12-04",
+  "total": 4,
   "groups": {
-    "CCF-A": [],
+    "CCF-A": [
+      "arxiv:2612.04552"
+    ],
     "CCF-B": [],
     "CCF-C": [],
     "arXiv": [
-      "arxiv:2612.01503"
+      "arxiv:2612.05132",
+      "arxiv:2612.04978",
+      "arxiv:2612.04831"
     ],
     "unmatched": []
   },
   "papers": [
     {
-      "id": "arxiv:2612.01503",
-      "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
-      "abstract": "LLM agents performing multi-step tasks often need earlier observations or action outcomes that are no longer available in the current observation. We call this information decision-critical when changing its value changes the correct next action while the task and current observation remain fixed. Existing memory benchmarks evaluate information recovery or task execution, but do not systematically check whether changing the earlier information being tested changes the correct next action. We introduce the Decision-Critical Memory Benchmark (DC-Bench), containing 800 trajectory pairs across eight domains spanning web, desktop, mobile, and tool use. Each pair differs locally in earlier information but shares the same task and current observation, while requiring different next actions. We evaluate information recoverability (L1) through a fixed reader and decision use (L2) through a fixed policy, testing whether the same memory supports recovery of decision-critical information and correct action selection. Paired accuracy requires correct responses for both trajectories, so a default response that succeeds in only one receives no credit. We evaluate 12 existing methods covering rule-based history retention, in-context memory, and external memory. Their best paired accuracies are 57.5% at L1 and 27.9% at L2. We also introduce DC-Ledger, a training-free in-context memory method that selects ledger fields by reasoning about how different values would change the correct action. It achieves 64.6% at L1 and 37.5% at L2, outperforming the evaluated existing methods at both levels.",
+      "id": "arxiv:2612.05132",
+      "title": "Training-Free Improvement with Translation-Instruction Soft-Token Injection for Indonesian Retrieval Augmented Generation",
+      "abstract": "Off-the-shelf multilingual text-embedding models often underperform on Indonesian relative to high-resource languages such as English, and the usual remedy, fine-tuning, is costly and must be repeated whenever the base model changes. We study whether embedding quality on Indonesian can be improved without any parameter updates, using only interventions on the model input. We first show that prepending or appending a short natural-language translation-instruction to each text can shift its embedding toward the representation space of a higher-resource language, where the model is stronger; our hypothesis is that this shift yields a higher-quality embedding vector, one that produces better pairwise similarity and retrieval performance, and we tested this directly on downstream benchmarks. We then propose a training-free method that compresses such an instruction into a single dense vector, a soft token, and injects it directly in embedding space at inference time. The soft token is computed once from an unlabeled corpus by pooling the instruction's token embeddings using the attention each instruction token receives, and is reused across all inputs. Because the injection acts only on the input embedding sequence, it is compatible with standard inference engines such as vLLM. On three Indonesian benchmarks covering semantic relatedness and retrieval, and across five recent open-weight embedding models, a training-free input-side intervention improves over the untuned baseline in most model and task settings (11 of 15).",
       "authors": [
-        "Leon Oks",
-        "Kelvin Li",
-        "Wei Lin",
-        "Dhruv Pendharkar",
-        "Leonid Karlinsky",
-        "Trevor Darrell",
-        "Roei Herzig"
+        "Tjeng Wawan Cenggoro",
+        "Ganjar Widiatmansyah",
+        "Evan Purnama"
       ],
       "source": "arxiv",
-      "publish_date": "2026-12-01",
+      "publish_date": "2026-12-03",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "matched_keywords": [
+        "retrieval augmented generation"
+      ],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.05132",
+      "pdf_url": "https://arxiv.org/pdf/2612.05132.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2612.04978",
+      "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+      "abstract": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible. In the limit, any language model with full support will produce a verified solution given unbounded time. Thus, time-to-solution is the principal metric that distinguishes the quality of agents in the verified setting. We study how this search cost, measured in output tokens, scales with the size of an in-context curriculum and depends on its composition. Our testbed is iterative Trainium kernel generation, using a formal verifier on Rust representations and fixed acceptance checks. Across held-out targets, task-relevant curricula exhibit an approximate power law between curriculum size and log-speedup over the measured range, and outperform generic verified code. According to the theory of stochastic dynamical systems, the power-law exponent provides an empirical estimate of the growth rate of algorithmic mutual information between curriculum and target task as the curriculum grows. Curated curricula reach about a 2.9x output-token speedup over no curriculum; the lowest measured solve cost is 52% lower, including curriculum prefill. To select examples before running the search, we evaluate a score based on how they change the likelihood of the unfinished target program, which strongly predicts downstream speedup. Curriculum also improves solve rates for weaker agents and yields faster executable kernels at a fixed search budget.",
+      "authors": [
+        "Simran Kaur",
+        "Evan Becker",
+        "Benjamin Bowman",
+        "Aditya Golatkar",
+        "Alessandro Achille",
+        "Wei Xia",
+        "Stefano Soatto"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-03",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "stat.ML"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.04978",
+      "pdf_url": "https://arxiv.org/pdf/2612.04978.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2612.04552",
+      "title": "Good Papers: Telling Which Research Papers Are Worth Reading",
+      "abstract": "Machine learning now produces thousands of papers a month, yet the signals researchers use to choose what to read are slow (citations), coarse (accept-or-reject decisions) or driven by promotion (upvotes and social media). We present Good Papers, an open-source website that answers one question for each new paper: is it worth reading? Each paper receives a 0-100% score and a plain label from two complementary sources. An AI panel of 20 reviewer personas, each answering one narrow question with a calibrated threshold, rates every paper the moment it appears and serves as a prior. Readers then take over by voting \"Worth reading\" or \"Not for me\", with safeguards against self-promotion, bloc voting and herding: conflict-of-interest filtering, reputation weights, bridging-based aggregation and voting before the score is revealed. A multi-agent discussion, in which personas with opposing verdicts debate each paper, explains every score. The live system rates trending preprints daily and covers all accepted papers at NeurIPS 2026; an early analysis shows that the panel's judgments are nearly independent of popularity. The site is at https://www.goodpapers.org, and the code at https://github.com/LzyFischer/good-papers.",
+      "authors": [
+        "Zhenyu Lei",
+        "Shangbin Feng",
+        "Zhaoxuan Tan",
+        "Binchi Zhang",
+        "Zihan Chen",
+        "Ruocheng Guo",
+        "Heng Wang",
+        "Chenyang Qiu",
+        "Song Wang",
+        "Yushun Dong",
+        "Yue Zhao",
+        "Jundong Li"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-02",
+      "venue": null,
+      "ccf_level": "A",
+      "arxiv_category": "cs.IR",
+      "categories": [
+        "cs.IR"
+      ],
+      "matched_keywords": [],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.04552",
+      "pdf_url": "https://arxiv.org/pdf/2612.04552.pdf",
+      "ccf_match": "NeurIPS"
+    },
+    {
+      "id": "arxiv:2612.04831",
+      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+      "abstract": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss. We present LongMemOS, a single-executable Rust deterministic memory operating system with a zero-LLM, zero-learned-embedding write path. Incoming turns are persisted offline in an encrypted, append-only local store split at 32 KiB UTF-8 boundaries, with server-assigned monotonic sequence numbers, SHA-256 verification, and an embedded lightweight graph index. Conflict tracking and multi-path retrieval are decoupled from writes via explicit supersedes chains and optional asynchronous consolidation. Using one frozen binary (SHA-256: 6fe5dc92...), we evaluate five public benchmarks across six sets (10,957 evaluations): 95.40% on LongMemEval-S (477/500), 92.40% on LongMemEval-M (462/500), 92.86% on LoCoMo Cat 1-4 (Cat 5: 65.02%), 71.22% pass on BEAM 1M/10M subsets (641/900; mean 65.24%), 75.92% mean (80.36% pass, 65.42% >= 0.9) on PersonaMem-v2 128k (5,000 items), and 75.92% micro-avg (66.96% four-cap pooled; 64.75% paper-grouped R@10; 63.64% R@5; 91.00% CR-SH; 10.00% CR-MH) on MemoryAgentBench (2,071 items). Frozen 6fe5dc92 reports 167 ms cold start, ~75 MB typical RSS, and ~195 MB peak on BEAM-10M (USD 0 write-time model fee); separate v2.1 tests measure 40.3 ms (Linux/WSL2) and 59.3 ms (Windows) cold starts. We release the 10,957-record sanitized audit kit, offline verifier, UAMP v0.2.0 spec, and failure diagnostics.",
+      "authors": [
+        "Yi Wang"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-03",
       "venue": null,
       "ccf_level": null,
       "arxiv_category": "cs.AI",
@@ -36,9 +121,9 @@
       "matched_keywords": [
         "agent memory"
       ],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.01503",
-      "pdf_url": "https://arxiv.org/pdf/2612.01503.pdf",
+      "score": 3,
+      "url": "https://arxiv.org/abs/2612.04831",
+      "pdf_url": "https://arxiv.org/pdf/2612.04831.pdf",
       "ccf_match": null
     }
   ]
