@@ -1,11 +1,9 @@
 {
-  "generated_at": "2026-12-04T10:26:34.301572Z",
-  "date": "2026-12-04",
-  "total": 4,
+  "generated_at": "2026-12-05T02:41:36.614781Z",
+  "date": "2026-12-05",
+  "total": 3,
   "groups": {
-    "CCF-A": [
-      "arxiv:2612.04552"
-    ],
+    "CCF-A": [],
     "CCF-B": [],
     "CCF-C": [],
     "arXiv": [
@@ -70,38 +68,6 @@
       "url": "https://arxiv.org/abs/2612.04978",
       "pdf_url": "https://arxiv.org/pdf/2612.04978.pdf",
       "ccf_match": null
-    },
-    {
-      "id": "arxiv:2612.04552",
-      "title": "Good Papers: Telling Which Research Papers Are Worth Reading",
-      "abstract": "Machine learning now produces thousands of papers a month, yet the signals researchers use to choose what to read are slow (citations), coarse (accept-or-reject decisions) or driven by promotion (upvotes and social media). We present Good Papers, an open-source website that answers one question for each new paper: is it worth reading? Each paper receives a 0-100% score and a plain label from two complementary sources. An AI panel of 20 reviewer personas, each answering one narrow question with a calibrated threshold, rates every paper the moment it appears and serves as a prior. Readers then take over by voting \"Worth reading\" or \"Not for me\", with safeguards against self-promotion, bloc voting and herding: conflict-of-interest filtering, reputation weights, bridging-based aggregation and voting before the score is revealed. A multi-agent discussion, in which personas with opposing verdicts debate each paper, explains every score. The live system rates trending preprints daily and covers all accepted papers at NeurIPS 2026; an early analysis shows that the panel's judgments are nearly independent of popularity. The site is at https://www.goodpapers.org, and the code at https://github.com/LzyFischer/good-papers.",
-      "authors": [
-        "Zhenyu Lei",
-        "Shangbin Feng",
-        "Zhaoxuan Tan",
-        "Binchi Zhang",
-        "Zihan Chen",
-        "Ruocheng Guo",
-        "Heng Wang",
-        "Chenyang Qiu",
-        "Song Wang",
-        "Yushun Dong",
-        "Yue Zhao",
-        "Jundong Li"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-02",
-      "venue": null,
-      "ccf_level": "A",
-      "arxiv_category": "cs.IR",
-      "categories": [
-        "cs.IR"
-      ],
-      "matched_keywords": [],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.04552",
-      "pdf_url": "https://arxiv.org/pdf/2612.04552.pdf",
-      "ccf_match": "NeurIPS"
     },
     {
       "id": "arxiv:2612.04831",
