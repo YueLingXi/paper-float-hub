@@ -1,38 +1,185 @@
 {
-  "generated_at": "2026-12-08T06:55:02.241404Z",
-  "date": "2026-12-08",
-  "total": 1,
+  "generated_at": "2026-12-09T05:09:59.388005Z",
+  "date": "2026-12-09",
+  "total": 6,
   "groups": {
     "CCF-A": [
-      "arxiv:2612.09905"
+      "arxiv:2612.12896",
+      "arxiv:2612.11336"
     ],
     "CCF-B": [],
     "CCF-C": [],
-    "arXiv": [],
+    "arXiv": [
+      "arxiv:2612.12639",
+      "arxiv:2612.11982",
+      "arxiv:2612.12621",
+      "arxiv:2612.12108"
+    ],
     "unmatched": []
   },
   "papers": [
     {
-      "id": "arxiv:2612.09905",
-      "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
-      "abstract": "Autonomous research systems such as AI Scientist-v3 and EvoScientist, alongside general-purpose coding agents, now carry open scientific questions from literature review to finished manuscripts. Yet existing systems lock agents into fixed stage pipelines or single trajectories judged only on final papers. Modifying one component therefore requires a costly full rerun and obscures credit assignment. We introduce ResearchWorld, an environment that separates a persistent project world and state-owning roles from replaceable coding-agent workers. Checkpointed contracts, artifacts, and invocation receipts let workers be swapped mid-project to measure both local role and downstream paper impact. An optimizer also distills role skill packages from role benchmarks or world trajectories and redeploys them in place. Across 10 contamination-shielded NeurIPS 2026 tasks, ResearchWorld defeats Claude Code on 9 tasks (1 tie) under a code-and-trajectory auditing judge. On the Stanford Agentic Reviewer scale, ResearchWorld averages 1.08 times the source papers' scores (6.77) and outperforms EvoScientist (6.45) and AI Scientist-v3 (5.48). Distilled skills raise quality further.",
+      "id": "arxiv:2612.12639",
+      "title": "Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses",
+      "abstract": "Multimodal retrieval-augmented generation (RAG) is vulnerable to visual knowledge poisoning when retrieved images misrepresent query-relevant facts. Prior work on multimodal RAG poisoning largely targets these systems through textual payloads, such as manipulated captions or text embedded in images, and reports aggregate attack success rates (ASRs), which obscure how often poisoned evidence overturns otherwise correct answers. Meanwhile, existing image factuality benchmarks overlook how entity and question context shape judgments. To this end, we present Vis-Poison, a novel purely visual knowledge poisoning attack, together with a knowledge-aware evaluation that defines two knowledge regimes based on whether the generator answers correctly without retrieval. To assess how well multimodal large language models (MLLMs) detect visual misinformation, we introduce the Visual Evidence Factuality Benchmark (VEF-Bench), comprising 1,260 factual--counterfactual image pairs, and evaluate MLLMs under progressively richer entity and question context. Building on this capability, we propose a defense that screens retrieved images for factual errors before generation. On two 30K-entry knowledge bases, black-box end-to-end ASRs range from 53.2% to 59.7%, reaching 76.6% in evaluated gray-box settings; given poisoned images, all five black-box generators yield the attacker-desired answer on over 60% of questions answered correctly without retrieval. Across six MLLMs, incorporating entity names and questions raises average visual factuality F1 from 27.1% to 47.6%. Applying this context-aware screening reduces average end-to-end ASR from 56.0% to 33.3%. These findings expose a substantial gap between consuming visual knowledge and verifying its factuality, highlighting visual factual discernment as critical for secure multimodal RAG.",
       "authors": [
-        "Jieke Wu",
-        "Balsam Alkouz",
-        "Basem Shihada"
+        "Rujin Liang",
+        "Siyuan Chen",
+        "Zhongpu Chen",
+        "Zhenzhu Chen",
+        "Zhi-Jie Wang",
+        "Yu Zhao",
+        "Yuhao Lei",
+        "Xin Miao"
       ],
       "source": "arxiv",
-      "publish_date": "2026-12-06",
+      "publish_date": "2026-12-08",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "matched_keywords": [
+        "multimodal rag"
+      ],
+      "score": 6,
+      "url": "https://arxiv.org/abs/2612.12639",
+      "pdf_url": "https://arxiv.org/pdf/2612.12639.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2612.11982",
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "abstract": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to preserve increasingly rich memories, driving up both construction and inference costs. However, preserving access to historical information does not require retaining all of it in constructed memory. Building on this insight, we introduce FlashMem, a framework that co-designs agent memory and LLM serving. Its memory organization provides readily usable context while guiding on-demand access to original evidence. At the serving level, we observe that memory workloads repeatedly process the same text segments under varying prompt compositions, exposing substantial opportunities for computation reuse beyond shared prefixes. The serving engine exploits this property through efficient KV reuse, accelerating both the proposed and existing memory pipelines. Across LoCoMo, LME-S, and HaluMem, FlashMem achieves performance improvements of 10.9%, 33.1%, and 62.3%, respectively, while reducing inference costs by 93.4%, 91.1%, and 83.2%. Compared with state-of-the-art PIC methods, FlashMem reduces time to first token (TTFT) by 30.2%, while requiring 84.6% less persistent KV storage than RAG with PIC. Our full code and results will be released at https://github.com/kvcache-ai/FlashMEM.",
+      "authors": [
+        "Huanming Shen",
+        "Mengyao Xu",
+        "Jiahao Wang",
+        "Yifan Zhang",
+        "Hongtao Chen",
+        "Chen Lin",
+        "Peilin LI",
+        "Ziwei Yuan",
+        "Yongwei Wu",
+        "Mingxing Zhang"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-07",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 6,
+      "url": "https://arxiv.org/abs/2612.11982",
+      "pdf_url": "https://arxiv.org/pdf/2612.11982.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2612.12896",
+      "title": "Report-Derived Pseudo-Labels for MRI-Only Knee Abnormality Classification Under Extreme Label Scarcity: An Exploratory Study",
+      "abstract": "Verified annotations for knee MRI are scarce, while radiology reports provide a potential source of weak supervision. We study MRI-only inference for anterior cruciate ligament (ACL) injury, medial meniscus tear, and joint effusion using the RSNA Knee Abnormalities Detection data, where 58 of 4,407 studies have verified labels. A rule-based extractor produced filtered report-derived labels for up to 1,609 additional studies; reports were not used as model input. Across repeated study-level three-fold cross-validation, the verified-only ResNet18 baseline achieved fold-run mean macro ROC-AUC 0.567 +/- 0.100, while the strongest single-seed configuration achieved 0.806+/-0.083 and a three-seed ensemble achieved 0.834+/-0.068. The pooled out-of-fold comparison between the full pseudo-label configuration and a verified-only control matched for optimizer steps was +0.106 macro AUC (95% bootstrap interval [0.039, 0.176]). The largest resolved ablation change was the ImageNet transfer-learning configuration, which also changed input-channel handling and normalization. Soft weighting and noisy-student filtering showed no resolvable improvement. These are exploratory internal-validation results: the filter was informed by errors in an 18-study audit that overlaps the cross-validation population; only 58 studies were verified, and patient-level independence could not be confirmed. Independent validation is required before drawing generalizable or clinical conclusions.",
+      "authors": [
+        "Hardik Runwal",
+        "Aaryan Utekar",
+        "Aadi Subramanya"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-08",
       "venue": null,
       "ccf_level": "A",
+      "arxiv_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "matched_keywords": [],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.12896",
+      "pdf_url": "https://arxiv.org/pdf/2612.12896.pdf",
+      "ccf_match": "ACL"
+    },
+    {
+      "id": "arxiv:2612.12621",
+      "title": "MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory",
+      "abstract": "Memory-augmented large language model agents place retrieved histories directly into the generation context. Existing retrieval and memory-security methods assess relevance or record eligibility, but leave the target-relative directional exposure of the exact selected memory pack uncharacterized. We introduce MADE (Memory Audit of Directional Exposure), a pre-generation auditing framework that separates relevance, declared targets, provenance, and rendering order while reporting complementary vector, scalar, and non-canceling exposure summaries. These summaries support context inspection and cost-explicit comparison of feasible memory packs before generation. Across ten Schwartz values, controlled interventions produce a 2.88-point supporting-opposing gap and an eleven-level dose-response slope of 1.83. Under matched retrieval score, source, token count, and pair constraints, aligned packs scored 0.44 points above opposed packs. Dimension-wise analyses show that response changes are concentrated in targeted dimensions while also extending to non-target dimensions. Semantic-access and frozen operating-point comparisons further increase target-expression scores, with explicit accounting for record-replacement and relevance costs. MADE also provides additional held-out ranking resolution beyond unweighted signed counts. Supporting-opposing intervals remain positive across nine generators, demonstrating broad cross-model consistency. On corpus-ID questions, selecting with the learned predictor also raises held-out response utility over a signed-fraction count. MADE therefore makes the directional state of selected memory context measurable and inspectable before response generation.",
+      "authors": [
+        "Jianhao Chen",
+        "Shiqin Wang",
+        "Haoyang Chen",
+        "Jiawei Chen",
+        "Jianjie Huang",
+        "Tieyun Qian"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-08",
+      "venue": null,
+      "ccf_level": null,
       "arxiv_category": "cs.AI",
       "categories": [
         "cs.AI"
       ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.12621",
+      "pdf_url": "https://arxiv.org/pdf/2612.12621.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2612.12108",
+      "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+      "abstract": "Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that this write path is an access-control boundary that read-side isolation does not cover. We configure Mem0 2.2.1 as one shared pool with per-user read gating (our construction: we omit Mem0's native per-user id, as its documented shared-namespace mode does). A co-tenant who only writes and reads its own records can then recover other users' private values: a wrong guess about a victim makes the extractor retrieve the victim's record without a read-permission check and reflect its true value into a record the attacker owns. On the real library this happens in $252/270$ wrong-guess writes ($30/30$ targets), provided the victim's stored memory names them. Whether the extractor narrates the retrieved value depends on the model, not its vendor: on the real library Claude Haiku and a current DeepSeek model each leak $252/270$ while gpt-4o-mini leaks $0/270$, and in our re-implementation seven of ten extractors stay at or below $0.06$; yet an explicit reconcile cue written into the attacker's own message makes six of the nine we tested leak at $0.87$--$1.00$. Ablating Mem0's prompt rules isolates no single cause, and the attacker can supply the cue itself; the flaw is architectural. Owner-scoping the extractor's context closes the value leak by construction (the victim's record never reaches the extractor) while preserving legitimate change-tracking.",
+      "authors": [
+        "Fei Wang",
+        "Nizar Kadri"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-07",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.12108",
+      "pdf_url": "https://arxiv.org/pdf/2612.12108.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2612.11336",
+      "title": "Settling Pure Differentially Private Covariance Estimation",
+      "abstract": "We study the problem of d-dimensional covariance matrix release under \\textit{pure} differential privacy with error measured in Schatten-p norms, where $p\\in[1,\\infty]$. We identify two meaningful sample-size regimes with qualitatively different behavior, and give a single efficient algorithm together with matching information-theoretic lower bounds throughout. In the \\emph{large-sample} regime $n\\gtrsim d^2/\\varepsilon$, we show that the simple K-norm mechanism analyzed by d'Orsi and Novikov (ALT 2026) is simultaneously optimal for all Schatten norms $p\\in[1,\\infty]$, yielding sharp rates from nuclear to spectral norm. In the \\emph{moderate-sample} regime $d/\\varepsilon\\lesssim n\\lesssim d^2/\\varepsilon$, the problem remains non-trivially solvable, but the K-norm mechanism becomes suboptimal. We then design a single improved, efficient, $\\varepsilon$-differentially private estimator based on the perturb-and-project framework; this estimator is optimal in all regimes and simultaneously for all Schatten norms. Prior to this work, improvements over the K-norm mechanism in this regime were only known for Frobenius loss (Nikolov, SODA 2023). A key feature of the moderate-sample regime is an inherent dependency of the error on the nuclear norm of the input, first observed by Dong, Liang, and Yi (NeurIPS 2022) and further investigated by d'Orsi and Novikov (ALT 2026). Our mechanism captures this dependence uniformly over p, and our lower bounds show it to be unavoidable, establishing optimal rates in all regimes, including the correct dependence on $\\|Σ\\|_*$. Our results extend and are optimal for the more general problem of privately releasing arbitrary matrices under nuclear-norm adjacency. Finally, our lower-bound techniques further generalize to higher-order tensors, establishing similar limitations for higher-order moment estimation under pure differential privacy.",
+      "authors": [
+        "Tommaso d'Orsi",
+        "Gleb Novikov",
+        "Walter McKelvie"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-07",
+      "venue": null,
+      "ccf_level": "A",
+      "arxiv_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.DS",
+        "stat.ML"
+      ],
       "matched_keywords": [],
       "score": 4,
-      "url": "https://arxiv.org/abs/2612.09905",
-      "pdf_url": "https://arxiv.org/pdf/2612.09905.pdf",
+      "url": "https://arxiv.org/abs/2612.11336",
+      "pdf_url": "https://arxiv.org/pdf/2612.11336.pdf",
       "ccf_match": "NeurIPS"
     }
   ]
