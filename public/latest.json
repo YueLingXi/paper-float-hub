@@ -1,23 +1,78 @@
 {
-  "generated_at": "2026-12-09T05:09:59.388005Z",
-  "date": "2026-12-09",
-  "total": 6,
+  "generated_at": "2026-12-10T09:04:18.286072Z",
+  "date": "2026-12-10",
+  "total": 7,
   "groups": {
     "CCF-A": [
-      "arxiv:2612.12896",
-      "arxiv:2612.11336"
+      "arxiv:2612.15445",
+      "arxiv:2612.12896"
     ],
     "CCF-B": [],
     "CCF-C": [],
     "arXiv": [
+      "arxiv:2612.14993",
+      "arxiv:2612.14093",
       "arxiv:2612.12639",
-      "arxiv:2612.11982",
       "arxiv:2612.12621",
-      "arxiv:2612.12108"
+      "arxiv:2612.14150"
     ],
     "unmatched": []
   },
   "papers": [
+    {
+      "id": "arxiv:2612.14993",
+      "title": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
+      "abstract": "Personalized agents are designed to support users over extended horizons by maintaining coherent memories of user preferences and behaviors that align with users' evolving goals. Existing learning-based approaches predominantly cast memory management as a long-horizon reinforcement learning (RL) problem driven by sparse terminal rewards. However, trajectory-level feedback suffers from severe temporal credit assignment across dozens of dialogue chunks, provides insufficient fine-grained operational guidance on whether to create or update entries, and incurs prohibitive query-time latency or off-policy state drift. We propose OPSDM, a framework that reformulates long-horizon personalized memory construction into chunk-wise on-policy self-distillation with dense, token-level supervision. Since intermediate memory operations lack ground-truth labels, we design a dual-perspective privileged information constructor: forward consistency analysis audits semantic overlaps against retrieved historical memories to arbitrate between targeted updates and new creations, while backward utility forecasting anticipates future user queries to retain downstream-critical details. Synthesized via closed-loop draft verification, this guidance conditions a frozen privileged teacher to supervise the student's on-policy rollouts at the token level. Furthermore, to eliminate prefix covariate shift induced by evolving memory states, we introduce online student replay, which dynamically reconstructs causal prefix memory banks under the current student policy. Experiments on the personalized memory benchmarks show that OPSDM outperforms retrieval-based methods and existing memory systems, thereby validating the effectiveness of on-policy self-distillation for agent memory.",
+      "authors": [
+        "Shuochen Liu",
+        "Na Luo",
+        "Yuhao Chen",
+        "Junda Lin",
+        "Derong Xu",
+        "Haotian Zhang",
+        "Xiangyu Zhao",
+        "Li Zeng",
+        "Tong Xu"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-09",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 6,
+      "url": "https://arxiv.org/abs/2612.14993",
+      "pdf_url": "https://arxiv.org/pdf/2612.14993.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2612.14093",
+      "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+      "abstract": "Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose thematic structure, and schemas drift unchecked. Destructive overwrites erase historical recall, while SQL DELETE breaks least-privilege audit databases. post-graph-rag (v1.23-v1.27) adds three strictly additive lifecycle layers inside one PostgreSQL database. Continuous-time Signals store unbounded latent direct and propagated accumulators with exact half-life decay, bounded tanh readout, bi-temporal and hub-safe ripples, and zero-residual retraction. A three-layer Concept overlay builds acyclic taxonomic DAGs and risk-tiered self-auditing ontologies. UPDATE-only tombstoning and batched provenance enforce least-privilege governance. Across seven paired PostgreSQL 18 suites (frontier gemini-3.6-flash with an independent three-judge panel plus local models), we isolate each mechanism on fixed graphs. On all 78 LongMemEval knowledge-update instances, relation signals reach 97.44 percent accuracy with 100 percent rank neutrality, while hard chunk filtering reveals a destructive-overwrite cliff on historical/comparative queries (100.0 percent to 28.6 percent, McNemar p = 0.0020). Across five Boeing 10-K filings, naive retraction poisons 63.9 percent of shared hubs and cuts relations by 91.0 percent; hub-safe protection spares 36/36 hubs, and pre-top-k UPDATE-only tombstoning reaches 100.0 percent unanimous accuracy with 1.0000 provenance accuracy and zero deletes. Concept overlays add +12.5 points on thematic synthesis (64.9 percent blind pairwise win rate) with 100 percent dossier suppression, safe-tier ontology promotion flags 12 signature violations, and six-partition retrieval sustains 14.62 QPS with 0.0 percent leakage. Code: https://github.com/crajah/post-graph-rag, https://github.com/crajah/post-graph",
+      "authors": [
+        "Chandan Rajah"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-08",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 6,
+      "url": "https://arxiv.org/abs/2612.14093",
+      "pdf_url": "https://arxiv.org/pdf/2612.14093.pdf",
+      "ccf_match": null
+    },
     {
       "id": "arxiv:2612.12639",
       "title": "Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses",
@@ -50,36 +105,31 @@
       "ccf_match": null
     },
     {
-      "id": "arxiv:2612.11982",
-      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
-      "abstract": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to preserve increasingly rich memories, driving up both construction and inference costs. However, preserving access to historical information does not require retaining all of it in constructed memory. Building on this insight, we introduce FlashMem, a framework that co-designs agent memory and LLM serving. Its memory organization provides readily usable context while guiding on-demand access to original evidence. At the serving level, we observe that memory workloads repeatedly process the same text segments under varying prompt compositions, exposing substantial opportunities for computation reuse beyond shared prefixes. The serving engine exploits this property through efficient KV reuse, accelerating both the proposed and existing memory pipelines. Across LoCoMo, LME-S, and HaluMem, FlashMem achieves performance improvements of 10.9%, 33.1%, and 62.3%, respectively, while reducing inference costs by 93.4%, 91.1%, and 83.2%. Compared with state-of-the-art PIC methods, FlashMem reduces time to first token (TTFT) by 30.2%, while requiring 84.6% less persistent KV storage than RAG with PIC. Our full code and results will be released at https://github.com/kvcache-ai/FlashMEM.",
+      "id": "arxiv:2612.15445",
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "abstract": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient reliable, not noisy feedback is quite expensive. We introduce PESTO, or \"Paper-Extracted Surrogate Task Optimization\", an approach for improving a model's ability to provide research guidance by learning from focused research tasks from scientific papers. We decompose papers into connected decisions such as identifying literature gaps, proposing methods, designing experiments, and interpreting results, and turn them into shorter-horizon problems with criterion-level rubric rewards. Applying this construction across many papers makes individual decisions easier to evaluate while drawing supervision from a broad range of published research approaches. We train a 27B-parameter model with SFT followed by RL on tasks derived from ICML, ICLR, NeurIPS, and arXiv papers on AI/ML. Training improves performance on held-out research tasks and transfers to more open-ended settings where proposed ideas need to be implemented and evaluated. PESTO improves downstream research outcomes and shows qualitative evidence of broader exploration. In a case study, it develops an extension that improves upon the reproduced baseline of an ICML 2026 oral paper excluded from our training corpus.",
       "authors": [
-        "Huanming Shen",
-        "Mengyao Xu",
-        "Jiahao Wang",
-        "Yifan Zhang",
-        "Hongtao Chen",
-        "Chen Lin",
-        "Peilin LI",
-        "Ziwei Yuan",
-        "Yongwei Wu",
-        "Mingxing Zhang"
+        "Yuxiao Qu",
+        "David Acuna",
+        "Jan Kautz",
+        "Ruslan Salakhutdinov",
+        "Aviral Kumar"
       ],
       "source": "arxiv",
-      "publish_date": "2026-12-07",
+      "publish_date": "2026-12-09",
       "venue": null,
-      "ccf_level": null,
-      "arxiv_category": "cs.CL",
+      "ccf_level": "A",
+      "arxiv_category": "cs.AI",
       "categories": [
-        "cs.CL"
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
       ],
-      "matched_keywords": [
-        "agent memory"
-      ],
-      "score": 6,
-      "url": "https://arxiv.org/abs/2612.11982",
-      "pdf_url": "https://arxiv.org/pdf/2612.11982.pdf",
-      "ccf_match": null
+      "matched_keywords": [],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.15445",
+      "pdf_url": "https://arxiv.org/pdf/2612.15445.pdf",
+      "ccf_match": "NeurIPS"
     },
     {
       "id": "arxiv:2612.12896",
@@ -133,54 +183,33 @@
       "ccf_match": null
     },
     {
-      "id": "arxiv:2612.12108",
-      "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
-      "abstract": "Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that this write path is an access-control boundary that read-side isolation does not cover. We configure Mem0 2.2.1 as one shared pool with per-user read gating (our construction: we omit Mem0's native per-user id, as its documented shared-namespace mode does). A co-tenant who only writes and reads its own records can then recover other users' private values: a wrong guess about a victim makes the extractor retrieve the victim's record without a read-permission check and reflect its true value into a record the attacker owns. On the real library this happens in $252/270$ wrong-guess writes ($30/30$ targets), provided the victim's stored memory names them. Whether the extractor narrates the retrieved value depends on the model, not its vendor: on the real library Claude Haiku and a current DeepSeek model each leak $252/270$ while gpt-4o-mini leaks $0/270$, and in our re-implementation seven of ten extractors stay at or below $0.06$; yet an explicit reconcile cue written into the attacker's own message makes six of the nine we tested leak at $0.87$--$1.00$. Ablating Mem0's prompt rules isolates no single cause, and the attacker can supply the cue itself; the flaw is architectural. Owner-scoping the extractor's context closes the value leak by construction (the victim's record never reaches the extractor) while preserving legitimate change-tracking.",
+      "id": "arxiv:2612.14150",
+      "title": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
+      "abstract": "Vision Language Models (VLMs) have extensive clinical applications, resulting in an increasing demand for medical VLMs. Despite their promising results, VLMs are susceptible to hallucinations that are clinically dangerous and poorly captured by text generation metrics. Retrieval augmented generation (RAG) helps in reducing hallucinations by incorporating relevant external knowledge during the autoregressive generation process. In this work, we use Visual RAG (VRAG) on the CheXpert Plus corpus with LLaVA 1.5-7B as the backbone, and measure hallucination directly through a controlled probing protocol. This framework takes an X-ray image as input to perform visual question answering (VQA) and medical report generation alongside mitigating hallucinations in the VLMs. LLaVA is first finetuned on frontal chest X-ray images paired with their raw reports, and then trained for VRAG. VQA test pairs are automatically constructed from the radiology reports, and three models are evaluated: a base model, a domain adapted model, and a VRAG finetuned model. All are evaluated under three retrieval conditions: no retrieval, VRAG retrieval, and a random-retrieval control. On CheXpert Plus, V-RAG finetuning with retrieval raises finding level precision from 0.549 to 0.844 and MCC from +0.159 to +0.472, corresponding to a reduction in the hallucination rate from 45.1% to 15.6%; the ordering no-retrieval < random < VRAG holds for both trained models on CheXpert Plus, MIMIC-CXR and IU X-Ray datasets. We found that retrieval relevance with visual grounding drives hallucination reduction. The generated reports are further grounded visually using MAIRA-2, which localizes the image region of each finding so that human evaluators can verify the reports in an interactive application we developed. We further use Reinforcement Learning with Verifiable Reward (RLVR) to reason about when retrieval is worth invoking.",
       "authors": [
-        "Fei Wang",
-        "Nizar Kadri"
+        "Shahira K. C.",
+        "Abhimanyu Prajapati",
+        "Sai Jagarlamudi",
+        "Sagar Bisht",
+        "Koleti Yashwanth Chowdary",
+        "C. Krishna Mohan"
       ],
       "source": "arxiv",
-      "publish_date": "2026-12-07",
+      "publish_date": "2026-12-09",
       "venue": null,
       "ccf_level": null,
-      "arxiv_category": "cs.AI",
+      "arxiv_category": "cs.CV",
       "categories": [
-        "cs.AI",
-        "cs.CR"
+        "cs.CV",
+        "cs.AI"
       ],
       "matched_keywords": [
-        "agent memory"
+        "retrieval augmented generation"
       ],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.12108",
-      "pdf_url": "https://arxiv.org/pdf/2612.12108.pdf",
+      "score": 3,
+      "url": "https://arxiv.org/abs/2612.14150",
+      "pdf_url": "https://arxiv.org/pdf/2612.14150.pdf",
       "ccf_match": null
-    },
-    {
-      "id": "arxiv:2612.11336",
-      "title": "Settling Pure Differentially Private Covariance Estimation",
-      "abstract": "We study the problem of d-dimensional covariance matrix release under \\textit{pure} differential privacy with error measured in Schatten-p norms, where $p\\in[1,\\infty]$. We identify two meaningful sample-size regimes with qualitatively different behavior, and give a single efficient algorithm together with matching information-theoretic lower bounds throughout. In the \\emph{large-sample} regime $n\\gtrsim d^2/\\varepsilon$, we show that the simple K-norm mechanism analyzed by d'Orsi and Novikov (ALT 2026) is simultaneously optimal for all Schatten norms $p\\in[1,\\infty]$, yielding sharp rates from nuclear to spectral norm. In the \\emph{moderate-sample} regime $d/\\varepsilon\\lesssim n\\lesssim d^2/\\varepsilon$, the problem remains non-trivially solvable, but the K-norm mechanism becomes suboptimal. We then design a single improved, efficient, $\\varepsilon$-differentially private estimator based on the perturb-and-project framework; this estimator is optimal in all regimes and simultaneously for all Schatten norms. Prior to this work, improvements over the K-norm mechanism in this regime were only known for Frobenius loss (Nikolov, SODA 2023). A key feature of the moderate-sample regime is an inherent dependency of the error on the nuclear norm of the input, first observed by Dong, Liang, and Yi (NeurIPS 2022) and further investigated by d'Orsi and Novikov (ALT 2026). Our mechanism captures this dependence uniformly over p, and our lower bounds show it to be unavoidable, establishing optimal rates in all regimes, including the correct dependence on $\\|Σ\\|_*$. Our results extend and are optimal for the more general problem of privately releasing arbitrary matrices under nuclear-norm adjacency. Finally, our lower-bound techniques further generalize to higher-order tensors, establishing similar limitations for higher-order moment estimation under pure differential privacy.",
-      "authors": [
-        "Tommaso d'Orsi",
-        "Gleb Novikov",
-        "Walter McKelvie"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-07",
-      "venue": null,
-      "ccf_level": "A",
-      "arxiv_category": "cs.LG",
-      "categories": [
-        "cs.LG",
-        "cs.DS",
-        "stat.ML"
-      ],
-      "matched_keywords": [],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.11336",
-      "pdf_url": "https://arxiv.org/pdf/2612.11336.pdf",
-      "ccf_match": "NeurIPS"
     }
   ]
 }
