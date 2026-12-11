@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-10T09:04:18.286072Z",
-  "date": "2026-12-10",
-  "total": 7,
+  "generated_at": "2026-12-11T10:39:35.447480Z",
+  "date": "2026-12-11",
+  "total": 5,
   "groups": {
     "CCF-A": [
-      "arxiv:2612.15445",
-      "arxiv:2612.12896"
+      "arxiv:2612.17303",
+      "arxiv:2612.15445"
     ],
     "CCF-B": [],
     "CCF-C": [],
     "arXiv": [
       "arxiv:2612.14993",
-      "arxiv:2612.14093",
-      "arxiv:2612.12639",
-      "arxiv:2612.12621",
+      "arxiv:2612.17109",
       "arxiv:2612.14150"
     ],
     "unmatched": []
@@ -51,57 +49,49 @@
       "ccf_match": null
     },
     {
-      "id": "arxiv:2612.14093",
-      "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
-      "abstract": "Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose thematic structure, and schemas drift unchecked. Destructive overwrites erase historical recall, while SQL DELETE breaks least-privilege audit databases. post-graph-rag (v1.23-v1.27) adds three strictly additive lifecycle layers inside one PostgreSQL database. Continuous-time Signals store unbounded latent direct and propagated accumulators with exact half-life decay, bounded tanh readout, bi-temporal and hub-safe ripples, and zero-residual retraction. A three-layer Concept overlay builds acyclic taxonomic DAGs and risk-tiered self-auditing ontologies. UPDATE-only tombstoning and batched provenance enforce least-privilege governance. Across seven paired PostgreSQL 18 suites (frontier gemini-3.6-flash with an independent three-judge panel plus local models), we isolate each mechanism on fixed graphs. On all 78 LongMemEval knowledge-update instances, relation signals reach 97.44 percent accuracy with 100 percent rank neutrality, while hard chunk filtering reveals a destructive-overwrite cliff on historical/comparative queries (100.0 percent to 28.6 percent, McNemar p = 0.0020). Across five Boeing 10-K filings, naive retraction poisons 63.9 percent of shared hubs and cuts relations by 91.0 percent; hub-safe protection spares 36/36 hubs, and pre-top-k UPDATE-only tombstoning reaches 100.0 percent unanimous accuracy with 1.0000 provenance accuracy and zero deletes. Concept overlays add +12.5 points on thematic synthesis (64.9 percent blind pairwise win rate) with 100 percent dossier suppression, safe-tier ontology promotion flags 12 signature violations, and six-partition retrieval sustains 14.62 QPS with 0.0 percent leakage. Code: https://github.com/crajah/post-graph-rag, https://github.com/crajah/post-graph",
+      "id": "arxiv:2612.17303",
+      "title": "Random Splits Overstate Knowledge Tracing",
+      "abstract": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that happen later in calendar time than the interactions it is tested on. A deployed model never has that information. We introduce KT-Timeline, a paired protocol that measures what this does to reported accuracy. On five public benchmarks we fix a cut-off time and score every model twice on exactly the same test interactions after the cut-off: once trained under the standard random learner split and once trained only on interactions before the cut-off. An amount-matched control separates the loss of training data from the shift in time, and a negative control repeats the comparison on interactions before the cut-off. Across four sequence models and a tree-based population-statistics probe, the standard split gives AUC that is 0.5 to 7.2 points higher on these future interactions, on every benchmark more than the margin between the two best sequence models. The gap comes from training on the future rather than from having less data in 17 of 25 model-benchmark pairs, is much smaller on interactions before the cut-off, and reaches 11.9 points on ASSISTments 2017 items never seen before the cut-off. Holding out the test learners' schools lowers AUC as well. The protocol also reorders models: on NeurIPS tasks 3-4 a feature-based logistic model moves from below to above every deep sequence model (Kendall tau = 0.50 over eight models). We argue that KT benchmarks should report a global-timeline evaluation alongside the random learner split, and we release code that regenerates every split from public data.",
       "authors": [
-        "Chandan Rajah"
+        "Haiwei Yu"
       ],
       "source": "arxiv",
-      "publish_date": "2026-12-08",
+      "publish_date": "2026-12-10",
       "venue": null,
-      "ccf_level": null,
-      "arxiv_category": "cs.AI",
+      "ccf_level": "A",
+      "arxiv_category": "cs.LG",
       "categories": [
-        "cs.AI"
+        "cs.LG",
+        "cs.CY"
       ],
-      "matched_keywords": [
-        "agent memory"
-      ],
-      "score": 6,
-      "url": "https://arxiv.org/abs/2612.14093",
-      "pdf_url": "https://arxiv.org/pdf/2612.14093.pdf",
-      "ccf_match": null
+      "matched_keywords": [],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.17303",
+      "pdf_url": "https://arxiv.org/pdf/2612.17303.pdf",
+      "ccf_match": "NeurIPS"
     },
     {
-      "id": "arxiv:2612.12639",
-      "title": "Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses",
-      "abstract": "Multimodal retrieval-augmented generation (RAG) is vulnerable to visual knowledge poisoning when retrieved images misrepresent query-relevant facts. Prior work on multimodal RAG poisoning largely targets these systems through textual payloads, such as manipulated captions or text embedded in images, and reports aggregate attack success rates (ASRs), which obscure how often poisoned evidence overturns otherwise correct answers. Meanwhile, existing image factuality benchmarks overlook how entity and question context shape judgments. To this end, we present Vis-Poison, a novel purely visual knowledge poisoning attack, together with a knowledge-aware evaluation that defines two knowledge regimes based on whether the generator answers correctly without retrieval. To assess how well multimodal large language models (MLLMs) detect visual misinformation, we introduce the Visual Evidence Factuality Benchmark (VEF-Bench), comprising 1,260 factual--counterfactual image pairs, and evaluate MLLMs under progressively richer entity and question context. Building on this capability, we propose a defense that screens retrieved images for factual errors before generation. On two 30K-entry knowledge bases, black-box end-to-end ASRs range from 53.2% to 59.7%, reaching 76.6% in evaluated gray-box settings; given poisoned images, all five black-box generators yield the attacker-desired answer on over 60% of questions answered correctly without retrieval. Across six MLLMs, incorporating entity names and questions raises average visual factuality F1 from 27.1% to 47.6%. Applying this context-aware screening reduces average end-to-end ASR from 56.0% to 33.3%. These findings expose a substantial gap between consuming visual knowledge and verifying its factuality, highlighting visual factual discernment as critical for secure multimodal RAG.",
+      "id": "arxiv:2612.17109",
+      "title": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
+      "abstract": "We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identifying and categorizing positive expressions in German YouTube comments. To address the task, we apply a Retrieval-Augmented Generation approach using large language models, experimenting with two target output formats, an XML-style and a CoNLL-style format. Our few-shot setup, which selects relevant training examples as demonstrations using dense encoders, enables the model to predict labeled spans effectively. Among all configurations, the XML-style prompt with the Qwen model achieved the best performance. Our system ranked third in the official evaluation, highlighting the potential of few-shot prompting of large language models for fine-grained span classification tasks, especially in low-resource scenarios.",
       "authors": [
-        "Rujin Liang",
-        "Siyuan Chen",
-        "Zhongpu Chen",
-        "Zhenzhu Chen",
-        "Zhi-Jie Wang",
-        "Yu Zhao",
-        "Yuhao Lei",
-        "Xin Miao"
+        "Georg Hofmann",
+        "Annemarie Friedrich"
       ],
       "source": "arxiv",
-      "publish_date": "2026-12-08",
+      "publish_date": "2026-12-10",
       "venue": null,
       "ccf_level": null,
-      "arxiv_category": "cs.CV",
+      "arxiv_category": "cs.CL",
       "categories": [
-        "cs.CV",
-        "cs.AI"
+        "cs.CL"
       ],
       "matched_keywords": [
-        "multimodal rag"
+        "retrieval augmented generation"
       ],
-      "score": 6,
-      "url": "https://arxiv.org/abs/2612.12639",
-      "pdf_url": "https://arxiv.org/pdf/2612.12639.pdf",
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.17109",
+      "pdf_url": "https://arxiv.org/pdf/2612.17109.pdf",
       "ccf_match": null
     },
     {
@@ -130,57 +120,6 @@
       "url": "https://arxiv.org/abs/2612.15445",
       "pdf_url": "https://arxiv.org/pdf/2612.15445.pdf",
       "ccf_match": "NeurIPS"
-    },
-    {
-      "id": "arxiv:2612.12896",
-      "title": "Report-Derived Pseudo-Labels for MRI-Only Knee Abnormality Classification Under Extreme Label Scarcity: An Exploratory Study",
-      "abstract": "Verified annotations for knee MRI are scarce, while radiology reports provide a potential source of weak supervision. We study MRI-only inference for anterior cruciate ligament (ACL) injury, medial meniscus tear, and joint effusion using the RSNA Knee Abnormalities Detection data, where 58 of 4,407 studies have verified labels. A rule-based extractor produced filtered report-derived labels for up to 1,609 additional studies; reports were not used as model input. Across repeated study-level three-fold cross-validation, the verified-only ResNet18 baseline achieved fold-run mean macro ROC-AUC 0.567 +/- 0.100, while the strongest single-seed configuration achieved 0.806+/-0.083 and a three-seed ensemble achieved 0.834+/-0.068. The pooled out-of-fold comparison between the full pseudo-label configuration and a verified-only control matched for optimizer steps was +0.106 macro AUC (95% bootstrap interval [0.039, 0.176]). The largest resolved ablation change was the ImageNet transfer-learning configuration, which also changed input-channel handling and normalization. Soft weighting and noisy-student filtering showed no resolvable improvement. These are exploratory internal-validation results: the filter was informed by errors in an 18-study audit that overlaps the cross-validation population; only 58 studies were verified, and patient-level independence could not be confirmed. Independent validation is required before drawing generalizable or clinical conclusions.",
-      "authors": [
-        "Hardik Runwal",
-        "Aaryan Utekar",
-        "Aadi Subramanya"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-08",
-      "venue": null,
-      "ccf_level": "A",
-      "arxiv_category": "cs.CV",
-      "categories": [
-        "cs.CV"
-      ],
-      "matched_keywords": [],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.12896",
-      "pdf_url": "https://arxiv.org/pdf/2612.12896.pdf",
-      "ccf_match": "ACL"
-    },
-    {
-      "id": "arxiv:2612.12621",
-      "title": "MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory",
-      "abstract": "Memory-augmented large language model agents place retrieved histories directly into the generation context. Existing retrieval and memory-security methods assess relevance or record eligibility, but leave the target-relative directional exposure of the exact selected memory pack uncharacterized. We introduce MADE (Memory Audit of Directional Exposure), a pre-generation auditing framework that separates relevance, declared targets, provenance, and rendering order while reporting complementary vector, scalar, and non-canceling exposure summaries. These summaries support context inspection and cost-explicit comparison of feasible memory packs before generation. Across ten Schwartz values, controlled interventions produce a 2.88-point supporting-opposing gap and an eleven-level dose-response slope of 1.83. Under matched retrieval score, source, token count, and pair constraints, aligned packs scored 0.44 points above opposed packs. Dimension-wise analyses show that response changes are concentrated in targeted dimensions while also extending to non-target dimensions. Semantic-access and frozen operating-point comparisons further increase target-expression scores, with explicit accounting for record-replacement and relevance costs. MADE also provides additional held-out ranking resolution beyond unweighted signed counts. Supporting-opposing intervals remain positive across nine generators, demonstrating broad cross-model consistency. On corpus-ID questions, selecting with the learned predictor also raises held-out response utility over a signed-fraction count. MADE therefore makes the directional state of selected memory context measurable and inspectable before response generation.",
-      "authors": [
-        "Jianhao Chen",
-        "Shiqin Wang",
-        "Haoyang Chen",
-        "Jiawei Chen",
-        "Jianjie Huang",
-        "Tieyun Qian"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-08",
-      "venue": null,
-      "ccf_level": null,
-      "arxiv_category": "cs.AI",
-      "categories": [
-        "cs.AI"
-      ],
-      "matched_keywords": [
-        "agent memory"
-      ],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.12621",
-      "pdf_url": "https://arxiv.org/pdf/2612.12621.pdf",
-      "ccf_match": null
     },
     {
       "id": "arxiv:2612.14150",
