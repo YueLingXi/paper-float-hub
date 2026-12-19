@@ -1,16 +1,13 @@
 {
-  "generated_at": "2026-12-18T23:56:32.945097Z",
-  "date": "2026-12-18",
-  "total": 3,
+  "generated_at": "2026-12-19T23:36:26.355410Z",
+  "date": "2026-12-19",
+  "total": 1,
   "groups": {
-    "CCF-A": [
-      "arxiv:2612.26159"
-    ],
+    "CCF-A": [],
     "CCF-B": [],
     "CCF-C": [],
     "arXiv": [
-      "arxiv:2612.28144",
-      "arxiv:2612.25673"
+      "arxiv:2612.28144"
     ],
     "unmatched": []
   },
@@ -39,76 +36,6 @@
       "score": 6,
       "url": "https://arxiv.org/abs/2612.28144",
       "pdf_url": "https://arxiv.org/pdf/2612.28144.pdf",
-      "ccf_match": null
-    },
-    {
-      "id": "arxiv:2612.26159",
-      "title": "LIVoice-Simul Technical Report",
-      "abstract": "We introduce LIVoice-Simul, an open-weight family of end-to-end streaming models for simultaneous speech-to-speech translation. The 0.6B model translates between Chinese and English, and the 4B model supports ten directions across Chinese, English, Japanese, and Korean. Both use a Thinker--Talker architecture with explicit read/write decisions. A gated bridge passes committed text and contextual states to the Talker, and a causal acoustic backend renders speech in the source speaker's voice. A five-stage training curriculum teaches the models to maintain prosody across consecutive commits. At inference time, asynchronous queues coordinate streaming generation, RelayCache bounds the 4B model's cache memory, and an adjustable write threshold controls startup latency without retraining. A translation can start promptly and still stall mid-phrase. We introduce \\textbf{FluentS2STBench}, a benchmark for playback continuity covering 13 subsets of RealSI, ACL~60/60, and FLEURS. Its core metric, the Grammar-Aware Pause Score (GAP), measures excess silence in seconds per 100 non-whitespace characters. GAP allows longer pauses between sentences than within words. LIVoice-Simul 4B ranks first or second by GAP on 12 of 13 subsets and achieves the lowest GAP in both directions into Korean. It averages 23.17 ASR-BLEU across ten FLEURS directions and ranks first in speaker similarity and prosody preservation on ACL~60/60 English-to-Chinese. On RealSI, the 0.6B model delivers first audio in a median of 1.33~s for English-to-Chinese and 1.38~s for Chinese-to-English.",
-      "authors": [
-        "Hao Guo",
-        "Wenqiang Liu",
-        "Zeyang Song",
-        "Haoming Li",
-        "Yangjing Zhou",
-        "Zihan Li",
-        "Zezhong Jin",
-        "Zaitian Wang",
-        "Jin Li",
-        "Aokai Hao",
-        "Junyao Yang",
-        "Zhaoyu Wang",
-        "Boyu Di",
-        "Zegao Yu",
-        "Xinyu Yang",
-        "Songqing Yang",
-        "Xiaoping Lei",
-        "Yuchen Song",
-        "Yucheng Huang",
-        "Junxuan Huang",
-        "Haiman Situ",
-        "Hao Fu",
-        "Liang Wang",
-        "Ruidong Wang",
-        "Zeng Zhao"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-16",
-      "venue": null,
-      "ccf_level": "A",
-      "arxiv_category": "cs.CL",
-      "categories": [
-        "cs.CL",
-        "cs.MM"
-      ],
-      "matched_keywords": [],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.26159",
-      "pdf_url": "https://arxiv.org/pdf/2612.26159.pdf",
-      "ccf_match": "ACL"
-    },
-    {
-      "id": "arxiv:2612.25673",
-      "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
-      "abstract": "Memory systems for assistants extract facts about people from conversations, and many of the words that pick out those people take their referent from the speaker: \"my mom is a nurse\", said by two people, is two facts about two women. We ask whether memory systems keep such referents apart. In 50,793 annotated person mentions from a television corpus, 63.6% are first or second person, and grouping \"my\" plus a relational noun by the phrase alone puts the same person in only 14.5% of grouped pairs. We then build a preregistered benchmark of 120 paired two-speaker histories in which each speaker's same-relation referent gets two attributes, once in speaker-relative wording (\"my brother\") and once in an explicit twin (\"Kira's brother\"). We run three open-source memory systems under one shared-transcript protocol and one fixed reader, read what each system stores, and score the answers. All three systems store more merged or misfiled facts under the relative wording. Graphiti does so in 39 of 120 relative histories against 3 of 120 explicit (+30.0 points, 95% interval +21.7 to +39.2), 33 against 3 counting merges alone, and answers with the other person's value in 24 against 2; Cognee's write-error difference is +13.3 points and Mem0's +6.7. A post hoc check that removes one known false-positive pattern of our store reader leaves Graphiti at 29 against 0. The reader alone, given the whole history, also gives the other person's value (8 against 0). The explicit twin adds names as well as removing the possessive, so the effect belongs to the whole wording change. We release the generator, the frozen sets, the scorers, every model output the tables are computed from, and a ledger of every paid call.",
-      "authors": [
-        "Ali Rahbar"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-16",
-      "venue": null,
-      "ccf_level": null,
-      "arxiv_category": "cs.CL",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "matched_keywords": [
-        "agent memory"
-      ],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.25673",
-      "pdf_url": "https://arxiv.org/pdf/2612.25673.pdf",
       "ccf_match": null
     }
   ]
