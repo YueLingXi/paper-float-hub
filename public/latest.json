@@ -1,132 +1,156 @@
 {
-  "generated_at": "2026-12-23T00:48:50.571091Z",
-  "date": "2026-12-23",
-  "total": 4,
+  "generated_at": "2026-12-24T00:56:50.745916Z",
+  "date": "2026-12-24",
+  "total": 5,
   "groups": {
     "CCF-A": [
-      "arxiv:2612.34531"
+      "arxiv:2612.36266",
+      "arxiv:2612.36232"
     ],
     "CCF-B": [],
     "CCF-C": [],
     "arXiv": [
-      "arxiv:2612.34253",
-      "arxiv:2612.34056",
-      "arxiv:2612.34037"
+      "arxiv:2612.36217",
+      "arxiv:2612.36145",
+      "arxiv:2612.36815"
     ],
     "unmatched": []
   },
   "papers": [
     {
-      "id": "arxiv:2612.34253",
-      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
-      "abstract": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must repeatedly scan the entire interaction history, whereas cascading retrieval reduces cost but risks irreversibly excluding relevant evidence. Iterative retrieval also cannot reliably detect omissions when the retrieved context provides no indication that relevant evidence is missing. We introduce RepeatMem, an attachable retrieval module that materializes reusable, query-independent key-to-session access paths as sessions arrive. At inference time, RepeatMem generates a Boolean selection program based on the given query, derives scope conditions, expands candidates from constituent posting lists, and ranks them using logical distance and key specificity. The resulting scope-aware ranking is fused with the native agent-memory retrieval result. Experiments on three long-term memory benchmarks with three agent memory systems show that RepeatMem consistently improves retrieval accuracy and evidence coverage, as well as downstream answer quality, while remaining far more efficient than full-scan retrieval. Our code is available at this link: https://github.com/asmath472/RepeatMem.",
+      "id": "arxiv:2612.36266",
+      "title": "Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains",
+      "abstract": "Activation steering modifies model behavior at inference time using directions extracted from internal representations. For reasoning calibration, vectors extracted from one domain can transfer to others, but the geometric basis of this transfer, its dependence on the model, and the benefits of pooling extraction data across domains remain insufficiently characterized. We study these questions using Steerable Reasoning Calibration (SEAL). We compare vectors extracted independently from mathematics, code, and logic with a vector extracted from pooled activations and a combined vector formed by averaging normalized domain directions. We evaluate all five vectors on MATH-500, APPS, and LogiQA2 using DeepSeek-R1-Distill-Qwen-1.5B and 7B. A single pooled vector supports calibration across all three domains. Relative to the unsteered baseline, pooled steering improves MATH-500 accuracy by 14.2 and 4.8 percentage points while reducing mean generated tokens by 34.2% and 20.0% on the two models, respectively. On the 1.5B model, we detect no accuracy difference between the pooled vector and the domain-specific vectors on any benchmark. Geometric analysis supports a shared component across domains: on the 1.5B model, the leading singular component accounts for 87.0% of the domain vectors' squared singular-value mass, and the pooled and combined vectors have a cosine similarity of 0.981. Similar alignment recurs at 7B. We treat the vectors as data, and the geometry of the set is consistent with how the vectors behave. A norm-matched random direction does not reproduce the effect. These findings support pooled extraction as an effective alternative to separate domain-specific calibration vectors across the evaluated reasoning domains in the two Qwen distillations. Code, vectors, and per-problem outcomes are available at https://github.com/esther119/cross-domain-reasoning-steering-neurips.",
       "authors": [
-        "Seonho An",
-        "Min-Soo Kim"
+        "Yung-Hsuan Yang",
+        "Wenyu Wang",
+        "Justin Tandon",
+        "Akhilesh Bitla",
+        "Kevin Zhu",
+        "Madhur Panwar",
+        "Anusha Mujumdar"
       ],
       "source": "arxiv",
-      "publish_date": "2026-12-21",
+      "publish_date": "2026-12-22",
       "venue": null,
-      "ccf_level": null,
-      "arxiv_category": "cs.AI",
+      "ccf_level": "A",
+      "arxiv_category": "cs.CL",
       "categories": [
-        "cs.AI",
         "cs.CL",
-        "cs.IR"
+        "cs.LG"
       ],
-      "matched_keywords": [
-        "agent memory"
-      ],
-      "score": 6,
-      "url": "https://arxiv.org/abs/2612.34253",
-      "pdf_url": "https://arxiv.org/pdf/2612.34253.pdf",
-      "ccf_match": null
+      "matched_keywords": [],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.36266",
+      "pdf_url": "https://arxiv.org/pdf/2612.36266.pdf",
+      "ccf_match": "NeurIPS"
     },
     {
-      "id": "arxiv:2612.34056",
-      "title": "Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents",
-      "abstract": "Long-term LLM agents should recover and combine evidence distributed across extended interaction histories. Existing memory systems reduce storage and retrieval costs by grouping and compressing interaction histories. However, these operations can weaken cross topic associations and fail to preserve temporal or entity connections, leaving multi-step queries with incomplete evidence chains. We propose Super-Mem, a structure-preserving framework for memory parsing, organization, and retrieval. Super-Mem first fuses overlapping text regions into coherent memory units. Then, it applies uncertainty-aware overlapping assignment to retain ambiguous memories in a limited number of related clusters, followed by constrained cluster integration that preserves essential contextual and evidential information. To quantify structural changes introduced by compression, we develop the Structural Fidelity Score, which compares cluster transition patterns before and after integration. During retrieval, Super-Mem adaptively retrieves complementary memories when the initial context is insufficient. Experiments on LoCoMo and LongMemEval-S demonstrate consistent improvements across multiple models. On LoCoMo, Super-Mem achieves the best overall BLEU under all evaluated models, outperforming the strongest baseline by up to 6.95 points. On LongMemEval-S, it achieves the highest accuracy under evaluated models, outperforming the strongest baseline by up to 7.60 percentage points. Ablation and perturbation analyses further identify relational organization as the primary contributor to these gains and reveal a consistent decline in answer quality as structural drift increases. These results demonstrate the effectiveness of structure preservation in building compact and reliable long-term agent memory.",
+      "id": "arxiv:2612.36232",
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "abstract": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
       "authors": [
-        "Jinying Xiao",
-        "Bin Ji",
-        "Xiaopeng Li",
-        "Jianling Li",
-        "Xiaodong Liu",
-        "Jun Ma",
-        "Chao Wang"
+        "Lixin Wu",
+        "Yunfei Liu",
+        "Qiao Cheng",
+        "Yitao Duan"
       ],
       "source": "arxiv",
-      "publish_date": "2026-12-21",
+      "publish_date": "2026-12-22",
+      "venue": null,
+      "ccf_level": "A",
+      "arxiv_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "matched_keywords": [],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.36232",
+      "pdf_url": "https://arxiv.org/pdf/2612.36232.pdf",
+      "ccf_match": "ACL"
+    },
+    {
+      "id": "arxiv:2612.36217",
+      "title": "BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory",
+      "abstract": "AI coworkers in a team's chat channels need one shared memory for many people over many months. The hard problem for that memory is conflict, not recall. A new fact on one topic can silently invalidate an older judgment on another, and two people can disagree. We present BeliefGraph, a memory layer that detects such cross-topic conflicts when a fact is written, independent of any query, and settles them under a contract, a rule file that each team writes. For one person the newest statement wins. Across people, both statements stay until a person decides, or a named owner of the topic wins. A language-model agent compares each new fact with facts on linked wiki pages, and deterministic code retires the losing fact and records the decision. On a corporate-finance benchmark with planted cross-topic conflicts, we score detection, resolution, serving, and answering separately, so a correct answer cannot hide an unrepaired memory. In the single-person setting, BeliefGraph detects 30 of 30 planted conflicts on the development set, durably repairs 27 of 30, and serves the corrected value without the outdated one in 26 of 30. On the comparison set it answers 28 of 30 contested questions correctly (93.3%) and recalls 89 of 90 ordinary facts (98.9%). The four compared memory systems either leave both values active or lose ordinary recall. BeliefGraph scores 164 of 199 (82%) on a public long-conversation benchmark. On a second benchmark of 20 two-person conflicts, it answers 20 of 20 questions correctly when a person decides and 19 of 20 when the topic owner decides, and it retires no fact without a recorded decision.",
+      "authors": [
+        "Jianhong Xin",
+        "Jake Schulte",
+        "Vinod Durairaj",
+        "Gary Chen",
+        "Rajeev Ranjan",
+        "Terry Ding",
+        "Juan Pablo De la Cruz Weinstein"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-22",
       "venue": null,
       "ccf_level": null,
       "arxiv_category": "cs.CL",
       "categories": [
         "cs.CL",
-        "cs.IR"
-      ],
-      "matched_keywords": [
-        "agent memory"
-      ],
-      "score": 6,
-      "url": "https://arxiv.org/abs/2612.34056",
-      "pdf_url": "https://arxiv.org/pdf/2612.34056.pdf",
-      "ccf_match": null
-    },
-    {
-      "id": "arxiv:2612.34531",
-      "title": "Best-of-Both-Worlds Bandits under Global Differential Privacy",
-      "abstract": "Best-of-both-worlds bandit algorithms exploit stochastic losses while retaining worst-case guarantees against adversarial losses, without knowing the environment in advance. Achieving this adaptivity under differential privacy requires balancing efficient learning and adversarial robustness within a fixed privacy budget. We introduce Private Detect-and-Switch (PrivDaS), which extends the detect-and-switch approach of Bubeck and Slivkins (COLT 2012) to private bandit learning. PrivDaS combines private successive elimination with tests for consistency with stochastic losses, continues to sample and monitor eliminated arms, and switches to a private adversarial algorithm when a test fails. Our construction controls the privacy cost across elimination, monitoring, and switching. For $K$ arms over $T$ rounds, PrivDaS satisfies pure global $ε$-differential privacy and has expected regret \\[ O\\bigg((\\log^2 T)\\sqrt{\\frac{KT}ε}+\\frac{1}ε\\bigg) \\quad\\text{and}\\quad O\\bigg( \\sum_{i:Δ_i>0} \\frac{(\\log T)\\bigl(1+\\log(1/Δ_i)\\bigr)} {\\min\\{Δ_i,ε\\}} \\bigg) \\] against oblivious adversaries and in stochastic environments, respectively, where $ε$ is the privacy parameter and $Δ_i$ is the suboptimality gap of arm $i$. These bounds recover, up to additional logarithmic factors in the inverse gaps and the horizon, the gap-dependent stochastic guarantee of Azize and Basu (NeurIPS 2022) and the adversarial guarantee of Asi, Raman, and Talwar (ICML 2025), previously obtained by algorithms designed separately for the two environments. To our knowledge, PrivDaS is the first bandit algorithm to achieve best-of-both-worlds regret guarantees under global differential privacy.",
-      "authors": [
-        "Keqin Chen",
-        "Yulian Wu",
-        "Canzhe Zhao",
-        "Vincent Y. F. Tan"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-21",
-      "venue": null,
-      "ccf_level": "A",
-      "arxiv_category": "cs.LG",
-      "categories": [
-        "cs.LG",
-        "cs.IT"
-      ],
-      "matched_keywords": [],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.34531",
-      "pdf_url": "https://arxiv.org/pdf/2612.34531.pdf",
-      "ccf_match": "NeurIPS"
-    },
-    {
-      "id": "arxiv:2612.34037",
-      "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
-      "abstract": "Long-term LLM agents must reconstruct a user's current state from interaction histories containing information that evolves over time. Although recent memory systems improve memory organization and temporal maintenance, their retrieval mechanisms often continue to prioritize semantic relevance. Consequently, retrieved records may be topically relevant yet have been superseded by later updates. To address these limitations, we propose T-MEM, a version-aware framework that preserves both factual evidence and its evolution. T-MEM formulates long-term memory retrieval as constructing a reliable evidence context for inferring the user's current state. During memory construction, it canonicalizes extracted facts, organizes them into semantic slots and fact families, and maintains version chains that indicate whether a newly observed fact confirms an earlier one, remains valid alongside it, or supersedes it. During retrieval, T-MEM grounds each query into structured constraints and adaptively combines structural retrieval with complementary semantic retrieval. It then packages the selected facts with their source events and provides a confidence signal to identify cases where the available evidence is insufficient or inconsistent. Experiments on LoCoMo and LongMemEval-S with two LLM backbones show that T-MEM achieves the strongest overall performance, with maximum relative gains of 6.3% and 18.9% over the strongest baselines, respectively. It also consistently provides more trustworthy retrieval results while maintaining compact contexts and moderate retrieval latency. Ablation studies show that version-aware organization and structural retrieval improve evidence quality.",
-      "authors": [
-        "Jinying Xiao",
-        "Bin Ji",
-        "Jianling Li",
-        "Xiaopeng Li",
-        "Shasha Li",
-        "Xiaodong Liu",
-        "Jun Ma",
-        "Luxiang Guo",
-        "Jie Yu"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-21",
-      "venue": null,
-      "ccf_level": null,
-      "arxiv_category": "cs.IR",
-      "categories": [
-        "cs.IR",
         "cs.AI"
       ],
       "matched_keywords": [
         "agent memory"
       ],
       "score": 4,
-      "url": "https://arxiv.org/abs/2612.34037",
-      "pdf_url": "https://arxiv.org/pdf/2612.34037.pdf",
+      "url": "https://arxiv.org/abs/2612.36217",
+      "pdf_url": "https://arxiv.org/pdf/2612.36217.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2612.36145",
+      "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+      "abstract": "LLM agents must deliver relevant evidence from growing interaction histories within limited reader contexts. Preserved interactions can still be excluded during retrieval and context selection. TagGraph preserves source interactions and indexes them with grounded hierarchical Who, What, When, Where, Why, and Extra tags. Explicit candidate admission, ranking, and whole-body packing make evidence selection inspectable. Matched retrieval comparisons use frozen Qwen- and provisional Gemma-ingested LongMemEval-S-cleaned memories; some evaluation questions had informed earlier filter development. On 325 Qwen-ingested questions, TagGraph achieves 84.62% QA accuracy versus 76.62% for BM25, 74.46% for MiniLM dense retrieval, and 81.85% for hybrid. Baselines search the same notes with tags+body under a shared GPT-4.1-mini reader, judge, and context policy; mean source-body contexts are 5.8-6.0K tokens. Paired intervals support gains over BM25 and dense retrieval; the hybrid QA difference remains uncertain. Complete-evidence retrieval at top-12 improves over hybrid in both ingestion conditions. Tag-augmentation and all-notes controls support useful vocabulary and ordering signals; a vocabulary-preserving flat index reproduces candidate sets, while ancestor tag context helps ranking under some conditions. Most inspected LoCoMo failures occur after admission; historical ATANT traces identify blocked recovery. These results establish an evaluated memory-retrieval pipeline whose stage outputs connect performance to inspectable evidence-selection decisions.",
+      "authors": [
+        "Yu-Shu Chen",
+        "Yu-Jung Liang",
+        "Pengtao Xie"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-22",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.IR"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.36145",
+      "pdf_url": "https://arxiv.org/pdf/2612.36145.pdf",
+      "ccf_match": null
+    },
+    {
+      "id": "arxiv:2612.36815",
+      "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+      "abstract": "Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interactions over time. This tutorial proposes and reviews the current long-term memory systems as a workload for multiple database systems (i.e. polyglot persistence systems). In particular, we propose to handle the storage and processing of long-term memories with five database paradigms, including knowledge graph databases, multi-model databases, spatiotemporal databases, probabilistic databases, and streaming databases. There are six tasks for long-term memory management, including consolidation, indexing, updating, compression, forgetting and retrieval. We discuss how to solve these six challenges of long-term memory with the five database systems. This tutorial will demonstrate two systems to show how to develop a polyglot database system to implement long-term memory. The tutorial targets researchers and practitioners who are interested in the synergy between AI agent memory and data management.",
+      "authors": [
+        "Yu Wang",
+        "Bowen Qin",
+        "Xinle Wu",
+        "Yao Lu",
+        "Jiaheng Lu"
+      ],
+      "source": "arxiv",
+      "publish_date": "2026-12-22",
+      "venue": null,
+      "ccf_level": null,
+      "arxiv_category": "cs.DB",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "matched_keywords": [
+        "agent memory"
+      ],
+      "score": 3,
+      "url": "https://arxiv.org/abs/2612.36815",
+      "pdf_url": "https://arxiv.org/pdf/2612.36815.pdf",
       "ccf_match": null
     }
   ]
