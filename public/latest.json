@@ -1,156 +1,40 @@
 {
-  "generated_at": "2026-12-24T00:56:50.745916Z",
-  "date": "2026-12-24",
-  "total": 5,
+  "generated_at": "2026-12-25T00:54:09.169782Z",
+  "date": "2026-12-25",
+  "total": 1,
   "groups": {
-    "CCF-A": [
-      "arxiv:2612.36266",
-      "arxiv:2612.36232"
-    ],
+    "CCF-A": [],
     "CCF-B": [],
     "CCF-C": [],
     "arXiv": [
-      "arxiv:2612.36217",
-      "arxiv:2612.36145",
-      "arxiv:2612.36815"
+      "arxiv:2612.38409"
     ],
     "unmatched": []
   },
   "papers": [
     {
-      "id": "arxiv:2612.36266",
-      "title": "Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains",
-      "abstract": "Activation steering modifies model behavior at inference time using directions extracted from internal representations. For reasoning calibration, vectors extracted from one domain can transfer to others, but the geometric basis of this transfer, its dependence on the model, and the benefits of pooling extraction data across domains remain insufficiently characterized. We study these questions using Steerable Reasoning Calibration (SEAL). We compare vectors extracted independently from mathematics, code, and logic with a vector extracted from pooled activations and a combined vector formed by averaging normalized domain directions. We evaluate all five vectors on MATH-500, APPS, and LogiQA2 using DeepSeek-R1-Distill-Qwen-1.5B and 7B. A single pooled vector supports calibration across all three domains. Relative to the unsteered baseline, pooled steering improves MATH-500 accuracy by 14.2 and 4.8 percentage points while reducing mean generated tokens by 34.2% and 20.0% on the two models, respectively. On the 1.5B model, we detect no accuracy difference between the pooled vector and the domain-specific vectors on any benchmark. Geometric analysis supports a shared component across domains: on the 1.5B model, the leading singular component accounts for 87.0% of the domain vectors' squared singular-value mass, and the pooled and combined vectors have a cosine similarity of 0.981. Similar alignment recurs at 7B. We treat the vectors as data, and the geometry of the set is consistent with how the vectors behave. A norm-matched random direction does not reproduce the effect. These findings support pooled extraction as an effective alternative to separate domain-specific calibration vectors across the evaluated reasoning domains in the two Qwen distillations. Code, vectors, and per-problem outcomes are available at https://github.com/esther119/cross-domain-reasoning-steering-neurips.",
+      "id": "arxiv:2612.38409",
+      "title": "When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments",
+      "abstract": "External memory cards help language model agents reuse verified domain rules and tool conventions without repeatedly inspecting large environments. Evolving deployments rarely stay stationary or reset completely; instead, they undergo local drift, where a specific policy clause, column coverage rule, or API argument contract shifts while neighboring rules stay valid. Across five controlled local drift panels spanning policy manuals (RuleArena-Tax, RuleArena-Airline-v2), SQL exploration (CLBench), and stateful enterprise APIs ($Δτ$-Bench) alongside four model families, we trace how a calibrated memory card becomes a silent liability. Reusing an unmodified card drops accuracy on changed targets to 0/48 on both RuleArena panels while suppressing manual checks, and yields plausible responses that corrupt persisted backend state in $Δτ$-Bench; unscoped edits swing to the opposite extreme, collapsing unaffected sibling and multi-clause slices to 0/36. Probing boundary discovery and automated updates exposes two core failure modes: coarse warnings either go ignored or waste hundreds of reads under unbroken memory compliance, while automated revisions from single episodes collapse into delta patches that drop stable clauses. Clause-bound triggers, coverage evidence, attributed feedback, complete scoped updates, and cards pairing explicit preconditions with concrete call signatures isolate drift cleanly across substrates and model scales.",
       "authors": [
-        "Yung-Hsuan Yang",
-        "Wenyu Wang",
-        "Justin Tandon",
-        "Akhilesh Bitla",
-        "Kevin Zhu",
-        "Madhur Panwar",
-        "Anusha Mujumdar"
+        "Yunhao Liang",
+        "Li Meng",
+        "Shiwen Ni"
       ],
       "source": "arxiv",
-      "publish_date": "2026-12-22",
+      "publish_date": "2026-12-23",
       "venue": null,
-      "ccf_level": "A",
-      "arxiv_category": "cs.CL",
-      "categories": [
-        "cs.CL",
-        "cs.LG"
-      ],
-      "matched_keywords": [],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.36266",
-      "pdf_url": "https://arxiv.org/pdf/2612.36266.pdf",
-      "ccf_match": "NeurIPS"
-    },
-    {
-      "id": "arxiv:2612.36232",
-      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-      "abstract": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
-      "authors": [
-        "Lixin Wu",
-        "Yunfei Liu",
-        "Qiao Cheng",
-        "Yitao Duan"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-22",
-      "venue": null,
-      "ccf_level": "A",
+      "ccf_level": null,
       "arxiv_category": "cs.CL",
       "categories": [
         "cs.CL"
       ],
-      "matched_keywords": [],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.36232",
-      "pdf_url": "https://arxiv.org/pdf/2612.36232.pdf",
-      "ccf_match": "ACL"
-    },
-    {
-      "id": "arxiv:2612.36217",
-      "title": "BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory",
-      "abstract": "AI coworkers in a team's chat channels need one shared memory for many people over many months. The hard problem for that memory is conflict, not recall. A new fact on one topic can silently invalidate an older judgment on another, and two people can disagree. We present BeliefGraph, a memory layer that detects such cross-topic conflicts when a fact is written, independent of any query, and settles them under a contract, a rule file that each team writes. For one person the newest statement wins. Across people, both statements stay until a person decides, or a named owner of the topic wins. A language-model agent compares each new fact with facts on linked wiki pages, and deterministic code retires the losing fact and records the decision. On a corporate-finance benchmark with planted cross-topic conflicts, we score detection, resolution, serving, and answering separately, so a correct answer cannot hide an unrepaired memory. In the single-person setting, BeliefGraph detects 30 of 30 planted conflicts on the development set, durably repairs 27 of 30, and serves the corrected value without the outdated one in 26 of 30. On the comparison set it answers 28 of 30 contested questions correctly (93.3%) and recalls 89 of 90 ordinary facts (98.9%). The four compared memory systems either leave both values active or lose ordinary recall. BeliefGraph scores 164 of 199 (82%) on a public long-conversation benchmark. On a second benchmark of 20 two-person conflicts, it answers 20 of 20 questions correctly when a person decides and 19 of 20 when the topic owner decides, and it retires no fact without a recorded decision.",
-      "authors": [
-        "Jianhong Xin",
-        "Jake Schulte",
-        "Vinod Durairaj",
-        "Gary Chen",
-        "Rajeev Ranjan",
-        "Terry Ding",
-        "Juan Pablo De la Cruz Weinstein"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-22",
-      "venue": null,
-      "ccf_level": null,
-      "arxiv_category": "cs.CL",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
       "matched_keywords": [
         "agent memory"
       ],
       "score": 4,
-      "url": "https://arxiv.org/abs/2612.36217",
-      "pdf_url": "https://arxiv.org/pdf/2612.36217.pdf",
-      "ccf_match": null
-    },
-    {
-      "id": "arxiv:2612.36145",
-      "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
-      "abstract": "LLM agents must deliver relevant evidence from growing interaction histories within limited reader contexts. Preserved interactions can still be excluded during retrieval and context selection. TagGraph preserves source interactions and indexes them with grounded hierarchical Who, What, When, Where, Why, and Extra tags. Explicit candidate admission, ranking, and whole-body packing make evidence selection inspectable. Matched retrieval comparisons use frozen Qwen- and provisional Gemma-ingested LongMemEval-S-cleaned memories; some evaluation questions had informed earlier filter development. On 325 Qwen-ingested questions, TagGraph achieves 84.62% QA accuracy versus 76.62% for BM25, 74.46% for MiniLM dense retrieval, and 81.85% for hybrid. Baselines search the same notes with tags+body under a shared GPT-4.1-mini reader, judge, and context policy; mean source-body contexts are 5.8-6.0K tokens. Paired intervals support gains over BM25 and dense retrieval; the hybrid QA difference remains uncertain. Complete-evidence retrieval at top-12 improves over hybrid in both ingestion conditions. Tag-augmentation and all-notes controls support useful vocabulary and ordering signals; a vocabulary-preserving flat index reproduces candidate sets, while ancestor tag context helps ranking under some conditions. Most inspected LoCoMo failures occur after admission; historical ATANT traces identify blocked recovery. These results establish an evaluated memory-retrieval pipeline whose stage outputs connect performance to inspectable evidence-selection decisions.",
-      "authors": [
-        "Yu-Shu Chen",
-        "Yu-Jung Liang",
-        "Pengtao Xie"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-22",
-      "venue": null,
-      "ccf_level": null,
-      "arxiv_category": "cs.AI",
-      "categories": [
-        "cs.AI",
-        "cs.IR"
-      ],
-      "matched_keywords": [
-        "agent memory"
-      ],
-      "score": 4,
-      "url": "https://arxiv.org/abs/2612.36145",
-      "pdf_url": "https://arxiv.org/pdf/2612.36145.pdf",
-      "ccf_match": null
-    },
-    {
-      "id": "arxiv:2612.36815",
-      "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
-      "abstract": "Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interactions over time. This tutorial proposes and reviews the current long-term memory systems as a workload for multiple database systems (i.e. polyglot persistence systems). In particular, we propose to handle the storage and processing of long-term memories with five database paradigms, including knowledge graph databases, multi-model databases, spatiotemporal databases, probabilistic databases, and streaming databases. There are six tasks for long-term memory management, including consolidation, indexing, updating, compression, forgetting and retrieval. We discuss how to solve these six challenges of long-term memory with the five database systems. This tutorial will demonstrate two systems to show how to develop a polyglot database system to implement long-term memory. The tutorial targets researchers and practitioners who are interested in the synergy between AI agent memory and data management.",
-      "authors": [
-        "Yu Wang",
-        "Bowen Qin",
-        "Xinle Wu",
-        "Yao Lu",
-        "Jiaheng Lu"
-      ],
-      "source": "arxiv",
-      "publish_date": "2026-12-22",
-      "venue": null,
-      "ccf_level": null,
-      "arxiv_category": "cs.DB",
-      "categories": [
-        "cs.DB",
-        "cs.AI"
-      ],
-      "matched_keywords": [
-        "agent memory"
-      ],
-      "score": 3,
-      "url": "https://arxiv.org/abs/2612.36815",
-      "pdf_url": "https://arxiv.org/pdf/2612.36815.pdf",
+      "url": "https://arxiv.org/abs/2612.38409",
+      "pdf_url": "https://arxiv.org/pdf/2612.38409.pdf",
       "ccf_match": null
     }
   ]
